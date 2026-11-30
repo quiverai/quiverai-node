@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 0f33c9fc-1c93-4296-9792-fbb1c4caef92
 management:
-  docChecksum: b9a57baae4e9eacb10e581f84269ebc2
+  docChecksum: bc41d5ee5eb16582588b7dab8fab9d7b
   docVersion: 1.0.0
   speakeasyVersion: 1.805.0
   generationVersion: 2.954.8
-  releaseVersion: 0.9.6
-  configChecksum: c3e944757b38692126e65442571a36d3
+  releaseVersion: 0.9.7-beta.0
+  configChecksum: b07d3a8b39a8235400296139084e0eda
   repoURL: https://github.com/quiverai/quiverai-node.git
   installationURL: https://github.com/quiverai/quiverai-node
   published: true
 persistentEdits:
-  generation_id: f426e1a2-f2a4-44e0-9b63-aa4b74d4c7f0
-  pristine_commit_hash: ba04490d8d307e3bd5fe3a865983780719fd5369
-  pristine_tree_hash: b837b74393b9846956a31b2e891331e468af72a2
+  generation_id: d30301bf-e13e-4b99-a355-ddea62b8842c
+  pristine_commit_hash: e3b9c78852c6e7313d6c5638f26678df065a110f
+  pristine_tree_hash: dbeaf9f8a3443e270aa11ef0ce902f28b2be6cd4
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -48,16 +48,16 @@ trackedFiles:
     pristine_git_object: 670ac0a62d7e568c9d44a14f5deafb8442a255d8
   FUNCTIONS.md:
     id: 21b9df02aaeb
-    last_write_checksum: sha1:880cdfabbe4cf945290b4afc1c5071d2eac61dd5
-    pristine_git_object: bffd835d5ef8738a2a69343a605cd386b364797e
+    last_write_checksum: sha1:b7f172ed52c13b4da1d58bb4dea355f906653662
+    pristine_git_object: 131bb8c40c38e9ee2a43b2e780b4b75dcd085862
   RUNTIMES.md:
     id: 620c490847b6
     last_write_checksum: sha1:e45b854f02c357cbcfdb8c3663000e8339e16505
     pristine_git_object: 27731c3b5ace66bedc454ed5acbe15075aacd3dc
   USAGE.md:
     id: 3aed33ce6e6f
-    last_write_checksum: sha1:8fd98ea6239f65fd95b53f2d4a3cac5e595bc5c9
-    pristine_git_object: 92d97b8b6e59c8d8bc26fad0f75ffd23caba8880
+    last_write_checksum: sha1:e456cefa1c58fae21790bce18dfbfcc9dbf9bb2d
+    pristine_git_object: 92ab6dea2b7af48204c6a87016b0b387a45967b4
   docs/lib/utils/retryconfig.md:
     id: 0ce9707cb848
     last_write_checksum: sha1:bc4454e196fcd219f5a78da690375a884f5ed07b
@@ -82,6 +82,18 @@ trackedFiles:
     id: dae198ce7e44
     last_write_checksum: sha1:8f36fd1f43bbd28454a6b02b21736c867fdbb579
     pristine_git_object: 2d2646ccf6f6cde1bb7a3ceba3d51b15a0b3231a
+  docs/sdk/models/operations/editiconrequest.md:
+    id: 156e06f1ae2b
+    last_write_checksum: sha1:5a3aae1bd5b788b07a9a85885d4f1104a7709261
+    pristine_git_object: d57a53e6e8b1d013e3676a59254174634c3026d7
+  docs/sdk/models/operations/editiconresponse.md:
+    id: 22f218004436
+    last_write_checksum: sha1:7301d83b07f443a21f54fd710efd2eed96f2a0ae
+    pristine_git_object: 646a508c13748eed7d560b0f0a314328c2b1d788
+  docs/sdk/models/operations/editiconresponseresult.md:
+    id: 138c87fab7ff
+    last_write_checksum: sha1:b392a0b0885574be2e0dfd97a79f11a2571fa0c7
+    pristine_git_object: 089589a101b500b0eeedc9e6a120d722eb6599c0
   docs/sdk/models/operations/editsvgrequest.md:
     id: 127f67cc5efc
     last_write_checksum: sha1:ceb14879cda2a105822e18af4213099656a12397
@@ -94,10 +106,22 @@ trackedFiles:
     id: df271762b12e
     last_write_checksum: sha1:c410a023430aea9617d8165ed9589eddd3831185
     pristine_git_object: 3cf6a1ae974bbbc5035f8adbc4906532e987dc74
+  docs/sdk/models/operations/generateiconsrequest.md:
+    id: 21ce797914c7
+    last_write_checksum: sha1:01f2f2b334088624784617a15dce702e99975917
+    pristine_git_object: af0f1b1650849f595f8dc3faeaa2e81ab871ba27
+  docs/sdk/models/operations/generateiconsresponse.md:
+    id: ec951e3e1aff
+    last_write_checksum: sha1:be607004e34db4fde1842bb400260d2834db23b2
+    pristine_git_object: b5c05c1669ce48984cdf3968a75e0e09595c7d23
+  docs/sdk/models/operations/generateiconsresponseresult.md:
+    id: dcc2619f36fa
+    last_write_checksum: sha1:8613f13ea03249be0f5bcf070fd030d624008f21
+    pristine_git_object: 9bfa5c4c4e36bd05b543c00bbb950a81dbd603e6
   docs/sdk/models/operations/generatesvgrequest.md:
     id: b07c55ef9171
-    last_write_checksum: sha1:628d95d5a3b339ae7b714774f8c0fd0d640f19f2
-    pristine_git_object: ba4544ed513d379863c2101bbcf9b17a8dc15550
+    last_write_checksum: sha1:c42cd7fb34bbcc97bea39db0fd9419edcafcdcb1
+    pristine_git_object: 8d0e2897b673e97d42788fe81fcec4a5366773b7
   docs/sdk/models/operations/generatesvgresponse.md:
     id: 736431b6ecab
     last_write_checksum: sha1:0fa49ef88efda1fb7e7abe8fcc991fd7b73e5b2a
@@ -116,8 +140,8 @@ trackedFiles:
     pristine_git_object: c63e233e485fc9ac2f7d69cfcb5f2e1a34a97929
   docs/sdk/models/operations/getmodelresponseresult.md:
     id: 6ec826929960
-    last_write_checksum: sha1:39b257f2e797c66a2240a8022584c9b325492e56
-    pristine_git_object: e80d6a9b2cb5ec0c739805c032a54397b67a7ab3
+    last_write_checksum: sha1:b9c67ff80937ded50f6eca6e7bed89d57775225c
+    pristine_git_object: 201e45d41f59da6313d6b915ed19302b252f82b7
   docs/sdk/models/operations/getorganizationbalanceresponse.md:
     id: a20bd3aa1fbd
     last_write_checksum: sha1:ad61800285eda3428303ad39937cdfb70faf05e0
@@ -132,12 +156,12 @@ trackedFiles:
     pristine_git_object: ed60872684f1e544d8e857b71566209f01bd9900
   docs/sdk/models/operations/listmodelsresponse.md:
     id: 69b1f119198c
-    last_write_checksum: sha1:58b8970d86c5d32f952b0e11488b24adac468acc
-    pristine_git_object: 9261fddb27b574f0779675de6f532d77e8637416
+    last_write_checksum: sha1:bc0cb0375f0fff9a5957e81d94115139145e7fa7
+    pristine_git_object: 4edaf952a942595272f171661338194332ddd305
   docs/sdk/models/operations/listmodelsresponseresult.md:
     id: 457903732c17
-    last_write_checksum: sha1:ec873eeb2d46682624e11aeb09f82be787ef35b1
-    pristine_git_object: 2f3856337ef3544d564c927a61f1c93810de2155
+    last_write_checksum: sha1:42cab96c76b707c45c9f68a6f71f50916a6df0c0
+    pristine_git_object: 558020428d20cf6edb23d17c9f49d033d003ef34
   docs/sdk/models/operations/objectt.md:
     id: ffb195d34a75
     last_write_checksum: sha1:bf08dc3e58a554eeff4eb1d1d1b257e631088433
@@ -190,6 +214,10 @@ trackedFiles:
     id: 9a5c6ba31eff
     last_write_checksum: sha1:2271a02777fab42a65fa9e73be9c524fcd5871f7
     pristine_git_object: 335732547eafb962c28f2d28769609ccb78b505d
+  docs/sdk/models/shared/event.md:
+    id: f90780173068
+    last_write_checksum: sha1:a4be75125279c362c3f08f105fd127b6946992b1
+    pristine_git_object: 5f63bc5e377584fce308d9425ecf5145aa841eb1
   docs/sdk/models/shared/five.md:
     id: 5179c5dd3f5c
     last_write_checksum: sha1:2ad7de234d427076d312bcef88f2d7baaa439553
@@ -204,12 +232,84 @@ trackedFiles:
     pristine_git_object: efb845954c913026627ac0d2567dc19a837410d6
   docs/sdk/models/shared/generatesvgrequest.md:
     id: 5c17111bcc8d
-    last_write_checksum: sha1:48f5675ae39b9ec20cb6d21a5f0caa131d47b01c
-    pristine_git_object: d35922ddb294538fde263d4cfb2c6bf97d792fa9
+    last_write_checksum: sha1:196f66b68de5331bd94dbaaa84df285d0234e556
+    pristine_git_object: 4100d76c51e327630a1bd03fa27b2b7d0e9078ff
   docs/sdk/models/shared/generatesvgrequestreasoningeffort.md:
     id: c59221ba2dd7
     last_write_checksum: sha1:1f228f403c4100a46d0cbfdc3ad3cf2c8578df3e
     pristine_git_object: 0acbf783673298b874777021699010f6d51d2390
+  docs/sdk/models/shared/iconeditrequest.md:
+    id: d02554683004
+    last_write_checksum: sha1:4445dfa03d5e4f185067019fe8193628a8bfa50f
+    pristine_git_object: def37089fe810ce30e6b412f7149f32f4bd8522f
+  docs/sdk/models/shared/iconeditrequestreasoningeffort.md:
+    id: a4226d479fe8
+    last_write_checksum: sha1:b0378ad2b68ba15e63c8595be20711c35fc3c0f8
+    pristine_git_object: b744f901a75e4c968041cebe76a92ea658a19918
+  docs/sdk/models/shared/iconeditresponse.md:
+    id: dd92c3652bca
+    last_write_checksum: sha1:c2bcb86188c34bc4cb07dc89b6cde9e0f74d9725
+    pristine_git_object: 65d56aa49f27d4cd5433dbe6af08fa481648ac23
+  docs/sdk/models/shared/iconeditresponsereasoningeffort.md:
+    id: d0fc4396b074
+    last_write_checksum: sha1:f1dab8d8c011baff56dee97f3a07aad0981c0156
+    pristine_git_object: 0994fb84f97ff693ed0ef6c69bf517696675888e
+  docs/sdk/models/shared/icongenerationdocument.md:
+    id: f8f08566a784
+    last_write_checksum: sha1:bee9bb616b9b20f4887ef0ff5ca247abbf690cd7
+    pristine_git_object: d83eb2227ddb7e0c634cc52dbaa1ca0c35315f3b
+  docs/sdk/models/shared/icongenerationrequest.md:
+    id: c5cf6f92c29e
+    last_write_checksum: sha1:9562faa39e4eb74a4010444945e642afa6b6cc97
+    pristine_git_object: 88ac6ac684af04776b8825b9108c80aca90b9b6a
+  docs/sdk/models/shared/icongenerationrequestreasoningeffort.md:
+    id: 5201eb080700
+    last_write_checksum: sha1:7921f7cd268e086fcb7da710d0d584a67877ea73
+    pristine_git_object: 985ebdb7332c382da083cb5a01477048a29e6b2d
+  docs/sdk/models/shared/icongenerationrequestsettings.md:
+    id: 71c8f04fe0c7
+    last_write_checksum: sha1:bec29721d7c3a9854e538001ff8d30981bfba109
+    pristine_git_object: dd335e88741ed917c6a1f26125970641631cd1a2
+  docs/sdk/models/shared/icongenerationresponse.md:
+    id: 6900db4b46a1
+    last_write_checksum: sha1:d3f511cade11759d756158e18af8a629ee4e3eec
+    pristine_git_object: c94a69176129f6f060239e09939a792949c241f5
+  docs/sdk/models/shared/icongenerationresponseinputtokensdetails.md:
+    id: 97acb9d69071
+    last_write_checksum: sha1:4413452df77538538da7e2d700a2baa8d334a7a2
+    pristine_git_object: dd251e77a574fdf4bcc64391478335419d8a459e
+  docs/sdk/models/shared/icongenerationresponseoutputtokensdetails.md:
+    id: 2070cf337910
+    last_write_checksum: sha1:c74631386a18ab4596dde6417538d904c3c841e6
+    pristine_git_object: ea181d8254dac4fa7a447bc83f55dfc3aa424ae8
+  docs/sdk/models/shared/icongenerationresponsereasoningeffort.md:
+    id: d2562b2cfc77
+    last_write_checksum: sha1:2c2e8c1c9fcdd9c1ef370f0dd74203ef425d07a8
+    pristine_git_object: c7b900da51cb35b9ac1547ce6e53c64d43a06560
+  docs/sdk/models/shared/icongenerationresponseservicetier.md:
+    id: 4cef14d45b87
+    last_write_checksum: sha1:67682c1bab94f167fc51c3b118349e09ef63409a
+    pristine_git_object: 38c9f499e949eb8f62b2679e9ac0d893620ce0e9
+  docs/sdk/models/shared/icongenerationresponseusage.md:
+    id: 5b89ae7774bf
+    last_write_checksum: sha1:c47a16eeb1a395b221faa25a445a2cf4ad3db6bb
+    pristine_git_object: f50dabf464ec2725f7c2608cd5e607b8b54077ef
+  docs/sdk/models/shared/icongenerationsubject.md:
+    id: ce56921f71a1
+    last_write_checksum: sha1:1a93799e14c2897660b07b129d1a7189d8b815ce
+    pristine_git_object: 1db8a0b678546dcdb6822bbf2761ce2f868f96d5
+  docs/sdk/models/shared/iconstreamevent.md:
+    id: 68c2a566ef9e
+    last_write_checksum: sha1:2b4588f92f62c2676110db802df127c0764667d2
+    pristine_git_object: 7e21a6004afeca01c726e1d471832e1d735e3812
+  docs/sdk/models/shared/iconstylecontract.md:
+    id: 9c6d1e786da8
+    last_write_checksum: sha1:c146db2eb6db39dec64708496d7e1102df4177f6
+    pristine_git_object: 1261a2aeb92af7e54d6ad457218504f6a68a894a
+  docs/sdk/models/shared/imageinputreference.md:
+    id: c63f4dc6d42a
+    last_write_checksum: sha1:07635c721022dee8bf41bb4345fe4205c14855a8
+    pristine_git_object: 3ee27fc18c572f033fc9d6f2291ca6016f1c9659
   docs/sdk/models/shared/imageinputreferencebase64.md:
     id: 3d98941349d9
     last_write_checksum: sha1:76057198f7a671fa802a5eb9c104d605e9f9eb09
@@ -226,18 +326,26 @@ trackedFiles:
     id: b188497fc29a
     last_write_checksum: sha1:4a02372e8ea84754cc655c8ee9fa382d703a5dfa
     pristine_git_object: 57e1520b20b6a67ff3548e4910be3561ed5df36e
+  docs/sdk/models/shared/inputtokensdetails.md:
+    id: 3c729056eaaa
+    last_write_checksum: sha1:c00131c60ca7c0269c19f24a23ab2d99f05c8e50
+    pristine_git_object: 7e3916f7247440a4b8dd70d03efbffc81ac70378
+  docs/sdk/models/shared/linecap.md:
+    id: 2420b874653f
+    last_write_checksum: sha1:e7969375a4012d8fa93fc20b4b26c0cdf49c580b
+    pristine_git_object: 2c8ea6e6f6bd83b26a82b0b8ea17c0259e1f0d61
   docs/sdk/models/shared/listmodelsresponse.md:
     id: 6de9c5c56ed9
-    last_write_checksum: sha1:6e015aa9a94d9471942876c3f5c741c300131cf0
-    pristine_git_object: 3098261b031f1530c8077c8877d47d618bd975c5
+    last_write_checksum: sha1:dbe8b2934c8a2e323869bc17df4018a189260ed1
+    pristine_git_object: 29595d6a325016bd1822776275b43a98713c454c
   docs/sdk/models/shared/mimetype.md:
     id: c529171ac637
     last_write_checksum: sha1:e27d202745a585c340e558c766fc3115e23552c9
     pristine_git_object: 6c92454c162d467ee26cf7e789e5049554466825
   docs/sdk/models/shared/model.md:
     id: 721c24735ff8
-    last_write_checksum: sha1:0ce17d6c55c669173699b761e73496de7564f29b
-    pristine_git_object: c62644aeddd98c477fb985085dca724c3a0f72f0
+    last_write_checksum: sha1:3886fafba0647cce4ce2a1ad64069ea5169fed78
+    pristine_git_object: fcc654bdc9fa9647daeca36cea2cf2999a22593e
   docs/sdk/models/shared/modelbilling.md:
     id: fe12a75db838
     last_write_checksum: sha1:d569b973e453801c5a8f42f10da976d56bf8f0b0
@@ -254,18 +362,26 @@ trackedFiles:
     id: cfea86b11a47
     last_write_checksum: sha1:8d5cc4ad321127f53bcd8e58a402c0ab84cea863
     pristine_git_object: a800e68aec477266a73af876ba956df0b3b53672
+  docs/sdk/models/shared/outlinesolid.md:
+    id: 0f21b3024784
+    last_write_checksum: sha1:29bedb5cffc3a1dd387830199759a39cad12b465
+    pristine_git_object: e35d8e6f63f566b7b2e97263e29408af1a02d207
   docs/sdk/models/shared/outputmodalities.md:
     id: 2faa108cc4ff
     last_write_checksum: sha1:cda5c7e2c0676052413f015d17abdcf8af0044fb
     pristine_git_object: d2e5e66fb2a05236c9abc7ce5a1c8eca24788136
+  docs/sdk/models/shared/outputtokensdetails.md:
+    id: 9d0a62096d31
+    last_write_checksum: sha1:2c1cafcfa5865e88d5e37c3ead5d83f0ac24d39c
+    pristine_git_object: bf08cc3ea56c7570cf09174ca53763aaab34b5bf
   docs/sdk/models/shared/pricing.md:
     id: d74a32b8ca72
-    last_write_checksum: sha1:64133ccc66f07021f2e7e56acf846e11a87f5436
-    pristine_git_object: 4f1e5936f384b779e257a9648ff33c38dd90e40d
+    last_write_checksum: sha1:ff8adfe0850c5447189eb6f95840b1084a440036
+    pristine_git_object: 12b45927185766f09880540551d458fb6f8b136f
   docs/sdk/models/shared/pricingcredits.md:
     id: c6ccbdaaa22e
-    last_write_checksum: sha1:4bc95115df64c0faadfbaf71e75feaafd720bf4c
-    pristine_git_object: 57c50a78e2f0097dbc0b9b440d7e426d783db178
+    last_write_checksum: sha1:edf9bed0460a114050d282985063970cd5e52f9f
+    pristine_git_object: b2c54112cd97f02fea52201581d3756fe5cedfdd
   docs/sdk/models/shared/pricingmodel.md:
     id: bc46ab07547c
     last_write_checksum: sha1:75bdac14912e31653a0dd26b8b1ea87e9d1b7618
@@ -294,10 +410,26 @@ trackedFiles:
     id: 972729c50a07
     last_write_checksum: sha1:25db3e94839837d802a542480ca92435b8ac2945
     pristine_git_object: e2bc469ea25ed54c0fa181624a7233389169a31c
+  docs/sdk/models/shared/servicetier.md:
+    id: 9fa5723c5386
+    last_write_checksum: sha1:c1281d44b70bb860e425a320ead7492c6b030b83
+    pristine_git_object: bbb1a0d6c2f948b8efa7f90e50d622472ed74dac
+  docs/sdk/models/shared/settings.md:
+    id: d843d22ee173
+    last_write_checksum: sha1:0ca01b69e6c2b27bfc09770a9e00bd206d92fda8
+    pristine_git_object: d7c1a23b1f7be4dcc02aafcc107b528673c1ba80
+  docs/sdk/models/shared/status.md:
+    id: d40dc096aca1
+    last_write_checksum: sha1:8f6dd8bf2a06993c6378125f2a1cfe1a4406b09e
+    pristine_git_object: 236e1bffc69c67d154f325bf54b796105dacead4
+  docs/sdk/models/shared/styleattributes.md:
+    id: 86ec60e18403
+    last_write_checksum: sha1:565b5c4e5d7106d3b18805dc1da727fc978b03df
+    pristine_git_object: ccc3c9ae65249740c410afa84e40d2c5926943f9
   docs/sdk/models/shared/supportedoperations.md:
     id: 46b652fbcc9e
-    last_write_checksum: sha1:ed388082257f3d4ce466c9451b26c5d7febc9591
-    pristine_git_object: f5a25eb9986e6ec9a83164b85642b70ec556fadc
+    last_write_checksum: sha1:a5c5f92dca73dee2f715def6d23d6371d7ba1ffe
+    pristine_git_object: 200860b443fc6d325c555063c2c256b664627fc6
   docs/sdk/models/shared/supportedsamplingparameters.md:
     id: ed6b2c04324d
     last_write_checksum: sha1:a8ef88036b7f9c055cb3cfea9e2fe3c314c2845a
@@ -394,6 +526,10 @@ trackedFiles:
     id: af3029677923
     last_write_checksum: sha1:a6510b8b58f982e02909774aa91f28f877704512
     pristine_git_object: 26c9174138cadba52482c3e2b25d82820e5feead
+  docs/sdk/models/shared/usage.md:
+    id: 0b2959b4bc86
+    last_write_checksum: sha1:44689f7cc3889537a55c78070d06bb724534a034
+    pristine_git_object: 8c3d8428e3d977a17b4d431faedfdd68d33bb0fa
   docs/sdk/models/shared/vectorizesvgrequest.md:
     id: 5e6a1ab1ca22
     last_write_checksum: sha1:fb07fcfb4c647b4170c5dc0d86ce9524d38390e9
@@ -408,28 +544,32 @@ trackedFiles:
     pristine_git_object: fe1a1d2660149dda3d5847a48310ab59350f80c4
   docs/sdks/animatesvg/README.md:
     id: 1282482a15b1
-    last_write_checksum: sha1:33eb8e5f70642a14cfaff28c790d33ab7653cb80
-    pristine_git_object: 52876f494598fa3805ecf428b0394b43da1b7cbf
+    last_write_checksum: sha1:9c9f62714141122ae53cb91d243cb8f796e8e979
+    pristine_git_object: 50bc205e58f8a91f45bf946f148f8ec3a2e91212
   docs/sdks/createsvgs/README.md:
     id: 3037e9dee7b8
-    last_write_checksum: sha1:35c9dcd1f29f233ca2528a6e73030e74bc53c2d6
-    pristine_git_object: 1b8261c587b5008e7833e9a69215e7bb8d18c2b6
+    last_write_checksum: sha1:1c67c76716ad2dc2cc418206a2c1fc224dffdb16
+    pristine_git_object: 69ecfd7395315dd5789434202a147ba80b4f002f
   docs/sdks/editsvg/README.md:
     id: ef43b0a27e5f
-    last_write_checksum: sha1:e1d24b98b4a7071ca4c6cfd8736c4cdadf43ed51
-    pristine_git_object: 1a966bba1d7095a0062b412dd4dbef37b60692b5
+    last_write_checksum: sha1:4885a2c97853372b259c169362761ccb850e1c6b
+    pristine_git_object: 3cd0226d689e9dbc254816617d0b410f721d1972
+  docs/sdks/icons/README.md:
+    id: cb8b7afb7ed4
+    last_write_checksum: sha1:08352bfd4f41040e63d62f9b65fe67eae6a31b24
+    pristine_git_object: b30392b8a613261ac3f6a7ba7669382dc96aa4ba
   docs/sdks/models/README.md:
     id: b35bdf4bc7ed
-    last_write_checksum: sha1:70538761c8636a06da30f8de7c7093f80e65205c
-    pristine_git_object: f52820a6edee9570a97cc7ec5b714046e8c2a6c3
+    last_write_checksum: sha1:e4c1bb2bcf24bb4aaa4b3ae3873c06dd7e5756bb
+    pristine_git_object: 73308ea2289c4e67f5fa353da0d20b5b5b84ebf9
   docs/sdks/organization/README.md:
     id: 69e4232b8432
     last_write_checksum: sha1:d3325c3a06a9b0c274133006a91ba87e8e05a588
     pristine_git_object: a1618734bfab337170d0efc1c2a6bd89d8448990
   docs/sdks/vectorizesvg/README.md:
     id: 3aa82aec666b
-    last_write_checksum: sha1:63873453850e5813467994ebae1df3b54f0969cb
-    pristine_git_object: 6dffe7d1afdd7ab825575e42505bfa29d8601407
+    last_write_checksum: sha1:042f56ec8ad6796f6f346655851838441817555f
+    pristine_git_object: b302d16ee468fea726369800b497d124a53cb14f
   eslint.config.mjs:
     id: 461c8d07f6da
     last_write_checksum: sha1:9398f326377fe47f67af2df6eb6370750c0790b4
@@ -442,22 +582,22 @@ trackedFiles:
     id: 9d0f69d6e677
     last_write_checksum: sha1:f7b025dec7c8264861c2824e2a88ce3021a095c5
     pristine_git_object: 5b3618b73bdc8773eaa7165764794089fbd0f44b
-  examples/modelsGetModel.example.ts:
-    id: 048b0179863f
-    last_write_checksum: sha1:40bc929aebca6c451c5d1593a464d647cd3a208a
-    pristine_git_object: cdbab9d8656ed4bf1e8b1f20db07dff9b4903d21
+  examples/iconsEditIcon.example.ts:
+    id: b7166f73c92c
+    last_write_checksum: sha1:b01082bb7ed4042327359093f95cfbbace11c9f8
+    pristine_git_object: 4608b67ec30bd81695dfb62d7f04b36a40297c1b
   examples/package.json:
     id: c1d7b0ec8e7e
     last_write_checksum: sha1:2180ec5380d94f4efbc363ff43336472ea47ba2f
     pristine_git_object: cc173cc598005ddf714e2215e0304c0ab85583a9
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:5c6f4651819e2d8a4f8a4fadd8855190278ce696
-    pristine_git_object: 1ac20d4c7067878d14c36b9454ac85317aef9fdb
+    last_write_checksum: sha1:72ef9c066c3ba49ad16bb6416b08283be093ab4a
+    pristine_git_object: 9a1974312b5deffc98fa36c6bad484327fd8bcd8
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:0d9d8f7ef401a808c5b77cb0de197207cdd49dcb
-    pristine_git_object: ee4fec796a0f3f8cb18380a87e625f6dd317501f
+    last_write_checksum: sha1:5c9782ca61e34f93f98f4a2a9e123fa7cbe10682
+    pristine_git_object: a801be93de33bb3d868ab79e69c8e8d272afa817
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:f68eeda1706ded6626e158d7a1e7bda00e0e71e2
@@ -474,6 +614,14 @@ trackedFiles:
     id: 273d36776ca9
     last_write_checksum: sha1:4f41658c35c54258724e419a5be34a95b1dde55c
     pristine_git_object: bbe6758e9a3d379e0a67417faee567046df2429c
+  src/funcs/iconsEditIcon.ts:
+    id: e56a91609cd4
+    last_write_checksum: sha1:74b48961ce2c95c6f5609e52d1704def3fcb98af
+    pristine_git_object: 2acd38240ab1b032d1a28654af4d3df95866d295
+  src/funcs/iconsGenerateIcons.ts:
+    id: 194bef43695a
+    last_write_checksum: sha1:7c9ab488bc305e82bfb27607c536b6bcabd1e286
+    pristine_git_object: 396785a94047dcc1f0b7365f478b02519d155ff9
   src/funcs/modelsGetModel.ts:
     id: 3c8e1af6fdc2
     last_write_checksum: sha1:0c0221efccfe35280c10caa5eeadcecfc7d204fc
@@ -512,8 +660,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:ce331873ea587e8de92a3a7341d9d1be6999bd9e
-    pristine_git_object: f357644de4a4238ae81615e1958e19b3d40afb95
+    last_write_checksum: sha1:4ccb25af2f9fb7f9d8addc52d891d569c82f65d8
+    pristine_git_object: b2a796cca79d90b6edc03d3a7a38d9710b110992
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:a257d6f6108693db2197617c579400bc8f0da914
@@ -574,6 +722,10 @@ trackedFiles:
     id: 695897db857f
     last_write_checksum: sha1:a9544cd54a8194eff572f9d0f78385dcb3d01c20
     pristine_git_object: b9f333828563a264827af012e2bb3b23a2918c77
+  src/sdk/icons.ts:
+    id: 0a96292df486
+    last_write_checksum: sha1:9fa0b1cf84a78448498ad2a6346d80618d90ec1d
+    pristine_git_object: a8a428c64e160a632a743a9cc98425f123610c82
   src/sdk/index.ts:
     id: a857902a703f
     last_write_checksum: sha1:ed6d64f2a6135349aa8498b8d8cff9ba85c7fb8f
@@ -610,10 +762,18 @@ trackedFiles:
     id: 51dbd5a203a1
     last_write_checksum: sha1:e1447591a1a74a45ab7ea00c7aa7c33768864baf
     pristine_git_object: 3ba529d1c3623779b951e9471c1a80e3481f42fa
+  src/sdk/models/operations/editicon.ts:
+    id: 5a7eca48c280
+    last_write_checksum: sha1:16104e4b908359d2307a186706604a623f20b5af
+    pristine_git_object: b9b7dcf4d474046e04f8fe0becacca7f5860d21d
   src/sdk/models/operations/editsvg.ts:
     id: 72cf04be6f25
     last_write_checksum: sha1:4327b0570aab7c2b2c89f4169670b916ca32780a
     pristine_git_object: b8fc7ad0160b58c3cd8c25b161c82ec9d649b29a
+  src/sdk/models/operations/generateicons.ts:
+    id: f1eeef426dcf
+    last_write_checksum: sha1:6c340f24fd381d2ab828dab55261d47ee713c0ed
+    pristine_git_object: 94bf96eeb7f36e8688cadf760e0dce3fb8ab9668
   src/sdk/models/operations/generatesvg.ts:
     id: 3a7b0bd9e270
     last_write_checksum: sha1:47ead4ac090d57d6c8739ed3f4aaf63f101d0676
@@ -628,8 +788,8 @@ trackedFiles:
     pristine_git_object: d0777296ed46ed20e3b757df7680a9775916e373
   src/sdk/models/operations/index.ts:
     id: b2864d0519d7
-    last_write_checksum: sha1:7fa4b23ad6322e90718a4715db060983e68ad9e7
-    pristine_git_object: 1704b878128ff56b87a2c7fe952f3bd4daaaa69f
+    last_write_checksum: sha1:121ea1abfacb13de3533331c808d4011f3bbbb59
+    pristine_git_object: 90f1e6ec65168f107824de556a2eb11f49884b31
   src/sdk/models/operations/listmodels.ts:
     id: 4bcd80c1aa2a
     last_write_checksum: sha1:e69e4b913f74d089061123b15db3273a38196bc6
@@ -662,6 +822,42 @@ trackedFiles:
     id: d0a0727cbb80
     last_write_checksum: sha1:d6dd222e61aa3c9aa2230007e599c03b14b1c304
     pristine_git_object: 38d9fca3ee1280c7dd24cd86bd38d290b27da130
+  src/sdk/models/shared/iconeditrequest.ts:
+    id: e12fea0f90c0
+    last_write_checksum: sha1:a1c6cf5585e32cefc65045ed7325c12be6f37c96
+    pristine_git_object: be380511676ce3ccd7c4bb574b262c3ca1f8310f
+  src/sdk/models/shared/iconeditresponse.ts:
+    id: 8f13f823d7e5
+    last_write_checksum: sha1:87c88b24e43670b595d299dc5ad0881bdf13e951
+    pristine_git_object: 212614835584446f31a374ad179d0a245885c86f
+  src/sdk/models/shared/icongenerationdocument.ts:
+    id: 0ab3358d06c7
+    last_write_checksum: sha1:fa1a4139b1aabcdad99384537b0edf6a6f52f2cd
+    pristine_git_object: 6872d5229548d9ed84c9c7d73a12d8d95fc29800
+  src/sdk/models/shared/icongenerationrequest.ts:
+    id: bb82d45283ad
+    last_write_checksum: sha1:d9a4a925f65775886bb896a9085998ce0c4fb15b
+    pristine_git_object: db50d0daf1bc2e90fe4a1b463496962f172b2469
+  src/sdk/models/shared/icongenerationresponse.ts:
+    id: e4ecbfce9f19
+    last_write_checksum: sha1:a8f9ece6325c714841df471684558d337d3f8847
+    pristine_git_object: 698fd7141911b370b5d1234a97df95bca356b852
+  src/sdk/models/shared/icongenerationsubject.ts:
+    id: 171954abb98b
+    last_write_checksum: sha1:35a6cc63408aee916e793044f081fafedb25dd2a
+    pristine_git_object: b6a302c778d1cf64ef5d520edf82fdf4bed19e52
+  src/sdk/models/shared/iconstreamevent.ts:
+    id: bf169b1c31e1
+    last_write_checksum: sha1:1403e2150e893cf3fef51e84a058660ffbce3bf0
+    pristine_git_object: 3f2b13fbb74a353b05a2c9844617317f3525829a
+  src/sdk/models/shared/iconstylecontract.ts:
+    id: dfcdd67bc75b
+    last_write_checksum: sha1:51f7bc177db3070bdea94c3a6735747a64d1aeae
+    pristine_git_object: 4dc70fcd944e83d9cd20e195aa415d33f35dfb19
+  src/sdk/models/shared/imageinputreference.ts:
+    id: 136320bd2a3c
+    last_write_checksum: sha1:faff8b53a34d0f58973393363436294ce9b41672
+    pristine_git_object: c001c9910d4b7b1daac9b105ff5bf1a5ba7ad265
   src/sdk/models/shared/imageinputreferencebase64.ts:
     id: 40fbaedaf6ea
     last_write_checksum: sha1:2e72203df62f262e027bd458cdc9b566589b9833
@@ -676,16 +872,16 @@ trackedFiles:
     pristine_git_object: 9e2d538d2c6fe75de05df56ab1a0c0ed48448e6f
   src/sdk/models/shared/index.ts:
     id: e97e906e3c14
-    last_write_checksum: sha1:bb8789256dba7ec1f8576bfef9c4e6236623bb50
-    pristine_git_object: 0ea36d39cf57cc60801cb126aec1b4d0cb50788f
+    last_write_checksum: sha1:39f7b632e05f1131f2373bdfc2df3d4d6a7e40e8
+    pristine_git_object: 858f9b68a7db8e1a238889cd157953ed10d5038e
   src/sdk/models/shared/listmodelsresponse.ts:
     id: d2d28dc575ca
     last_write_checksum: sha1:ef0b7f2e0d2143ef4f7e3482ec48ab9f6283c347
     pristine_git_object: 7c7d9aad9ab4313cb97a03bd8538dafad9cda8b1
   src/sdk/models/shared/model.ts:
     id: d8032b6e82b8
-    last_write_checksum: sha1:329b23b953c33e0d513e5330dfebd99ed233916d
-    pristine_git_object: 38baf2351a967a557b8ea327c94c104db8af026a
+    last_write_checksum: sha1:35ad8dbf8d4c507e78bf26c3d1dcbee7c43def28
+    pristine_git_object: 8de878942963e258885498d8efeab6490a716def
   src/sdk/models/shared/modelbilling.ts:
     id: 5311a4ae0b0a
     last_write_checksum: sha1:c6c302d3d57b0ed4e38f8c701589b8b736e2515f
@@ -702,6 +898,10 @@ trackedFiles:
     id: 4a9790ed1c2f
     last_write_checksum: sha1:f54ff18620a0612537f0a766f9c493414b073f6b
     pristine_git_object: 0a76161c0e9e5361d53187bc1da027a4f99e651d
+  src/sdk/models/shared/styleattributes.ts:
+    id: 9113f4e23a1e
+    last_write_checksum: sha1:b163bfc1195d08bf2814c9f604399bdd0b3bc8ad
+    pristine_git_object: 132785768b914d2aef22518e0c55abec8b802924
   src/sdk/models/shared/svgattributes.ts:
     id: c8d671f2e778
     last_write_checksum: sha1:71416ca6d30d2fd489cd9ff929c378a485f13265
@@ -768,8 +968,8 @@ trackedFiles:
     pristine_git_object: 86cfa40d425a96c8dbb818c01a370414f150f366
   src/sdk/sdk.ts:
     id: 784571af2f69
-    last_write_checksum: sha1:3c1dda2de73d303e8c6c771df0c8182fa52affd7
-    pristine_git_object: 6c02f1caebf0e70d6c0f176474f511d137156994
+    last_write_checksum: sha1:81fc7623aca6adde447d9a2801b04e9da7c563c1
+    pristine_git_object: c639a7bdf1a4ca75985732141e591df0db91b8a8
   src/sdk/types/async.ts:
     id: 966026768b05
     last_write_checksum: sha1:675d04bb4b4081dc3482f18de98674f9b446e7b4
@@ -932,6 +1132,12 @@ examples:
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
         "500":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    inferenceRegionUnsupported:
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
   retrieveModel:
     speakeasy-default-retrieve-model:
       parameters:
@@ -1514,6 +1720,17 @@ examples:
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
         "500":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    inferenceRegionUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
   editSVG:
     speakeasy-default-edit-SVG:
       parameters:
@@ -1721,6 +1938,17 @@ examples:
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
         "500":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    inferenceRegionUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
   generateIcon:
     speakeasy-default-generate-icon:
       requestBody:
@@ -2005,6 +2233,17 @@ examples:
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
         "500":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    inferenceRegionUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
   vectorizeSVG:
     basic:
       parameters:
@@ -2264,6 +2503,17 @@ examples:
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
         "500":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    inferenceRegionUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
   checkSVGVectorizability:
     url:
       requestBody:
@@ -2453,6 +2703,15 @@ examples:
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
         "500":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    inferenceRegionUnsupported:
+      parameters:
+        path:
+          model: "arrow-2"
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
   getOrganizationBalance:
     speakeasy-default-get-organization-balance:
       responses:
@@ -2492,5 +2751,385 @@ examples:
           application/json: {"code": "unauthorized", "message": "This API key's organization no longer exists, so the key cannot be used. Create a new key in the API Platform at https://platform.quiver.ai/api-keys, then retry.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 401}
         "500":
           application/json: {"code": "unauthorized", "message": "This API key's organization no longer exists, so the key cannot be used. Create a new key in the API Platform at https://platform.quiver.ai/api-keys, then retry.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 401}
+  editIcon:
+    invalid_request:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    animationSvgSourceInvalid:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    animationSvgSourceTooLarge:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    animationSvgSourceUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    inferenceRegionUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    invalidRequestBody:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    invalidRequestImage:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    maxOutputTokensExceeded:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    modelAnimationUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    modelOperationUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    previousResponseIdUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    reasoningStateUnavailable:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    referenceImagePayloadEmpty:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    referenceImagePayloadNotBase64:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    referenceImagePayloadTooLarge:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    tooManyReferenceImages:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    speakeasy-default-edit-icon:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+      responses:
+        "200":
+          application/json: {"created": 543550, "id": "<id>", "svg": "<value>"}
+        "400":
+          application/json: {"code": "invalid_api_key", "message": "<value>", "request_id": "<id>", "status": 79183}
+        "500":
+          application/json: {"code": "invalid_api_key", "message": "<value>", "request_id": "<id>", "status": 79183}
+  generateIcons:
+    invalid_request:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    animationSvgSourceInvalid:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    animationSvgSourceTooLarge:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    animationSvgSourceUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    inferenceRegionUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    invalidRequestBody:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    invalidRequestImage:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    maxOutputTokensExceeded:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    modelAnimationUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    modelOperationUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    previousResponseIdUnsupported:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    reasoningStateUnavailable:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    referenceImagePayloadEmpty:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    referenceImagePayloadNotBase64:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    referenceImagePayloadTooLarge:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    tooManyReferenceImages:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "400":
+          application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+        "500":
+          application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
+    speakeasy-default-generate-icons:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+      responses:
+        "200":
+          application/json: {"created": 298963, "data": [{"artwork_id": "<id>", "subject": "<value>", "svg": "<value>"}], "id": "<id>", "sRef": "<value>", "style_created": false}
+        "400":
+          application/json: {"code": "operation_rate_limit_exceeded", "message": "<value>", "request_id": "<id>", "status": 986857}
+        "500":
+          application/json: {"code": "operation_rate_limit_exceeded", "message": "<value>", "request_id": "<id>", "status": 986857}
 examplesVersion: 1.0.2
 generatedTests: {}

@@ -26,6 +26,8 @@ const value: shared.ListModelsResponse = {
       object: "model",
       ownedBy: "<value>",
       pricingCredits: {
+        iconEdit: 20,
+        iconGenerate: 20,
         svgAnimate: 25,
         svgEdit: 20,
         svgGenerate: 30,

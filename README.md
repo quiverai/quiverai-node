@@ -90,8 +90,21 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.models.getModel({
-    model: "arrow-0.5",
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      model: "F-150",
+      prompt: "<value>",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
 
   console.log(result);
@@ -122,8 +135,21 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.models.getModel({
-    model: "arrow-0.5",
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      model: "F-150",
+      prompt: "<value>",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
 
   console.log(result);
@@ -151,6 +177,11 @@ run();
 ### [EditSVG](docs/sdks/editsvg/README.md)
 
 * [editSVG](docs/sdks/editsvg/README.md#editsvg) - SVG edit
+
+### [Icons](docs/sdks/icons/README.md)
+
+* [editIcon](docs/sdks/icons/README.md#editicon) - Edit icon
+* [generateIcons](docs/sdks/icons/README.md#generateicons) - Generate icons
 
 ### [Models](docs/sdks/models/README.md)
 
@@ -186,6 +217,8 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`animateSVGAnimateSVG`](docs/sdks/animatesvg/README.md#animatesvg) - SVG animation
 - [`createSVGsGenerateSVG`](docs/sdks/createsvgs/README.md#generatesvg) - Text to SVG
 - [`editSVGEditSVG`](docs/sdks/editsvg/README.md#editsvg) - SVG edit
+- [`iconsEditIcon`](docs/sdks/icons/README.md#editicon) - Edit icon
+- [`iconsGenerateIcons`](docs/sdks/icons/README.md#generateicons) - Generate icons
 - [`modelsGetModel`](docs/sdks/models/README.md#getmodel) - Get Model
 - [`modelsListModels`](docs/sdks/models/README.md#listmodels) - List Models
 - [`organizationGetOrganizationBalance`](docs/sdks/organization/README.md#getorganizationbalance) - Get Organization Balance
@@ -211,15 +244,19 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.animateSVG.animateSVG({
-    animateSVGRequest: {
-      model: "arrow-2",
-      prompt: "Add a gentle pulsing animation to the triangle",
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      model: "F-150",
+      prompt: "<value>",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
       svgSource: {
-        base64:
-          "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJsOCAyMEg0eiIvPjwvc3ZnPg==",
+        base64: "PHN2Zy8+",
       },
-      temperature: 0.4,
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
@@ -249,8 +286,21 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.models.getModel({
-    model: "arrow-0.5",
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      model: "F-150",
+      prompt: "<value>",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   }, {
     retries: {
       strategy: "backoff",
@@ -290,8 +340,21 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.models.getModel({
-    model: "arrow-0.5",
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      model: "F-150",
+      prompt: "<value>",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
 
   console.log(result);
@@ -326,8 +389,21 @@ const quiverAI = new QuiverAI({
 
 async function run() {
   try {
-    const result = await quiverAI.models.getModel({
-      model: "arrow-0.5",
+    const result = await quiverAI.icons.editIcon({
+      iconEditRequest: {
+        model: "F-150",
+        prompt: "<value>",
+        reasoningEffort: "medium",
+        references: [
+          {
+            url: "https://example.com/uploads/reference1.png",
+          },
+        ],
+        svgSource: {
+          base64: "PHN2Zy8+",
+        },
+      },
+      xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
     });
 
     console.log(result);
@@ -382,8 +458,21 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.models.getModel({
-    model: "arrow-0.5",
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      model: "F-150",
+      prompt: "<value>",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
 
   console.log(result);
