@@ -69,6 +69,7 @@ export const EditIconResponseResult$inboundSchema: z.ZodType<
   z.instanceof(ReadableStream<Uint8Array>)
     .transform(stream => {
       return new EventStream(stream, rawEvent => {
+        if (rawEvent.data === "[DONE]") return { done: true, value: undefined };
         return {
           done: false,
           value: shared.IconStreamEvent$inboundSchema.parse(rawEvent),
@@ -100,6 +101,9 @@ export const EditIconResponse$inboundSchema: z.ZodType<
     z.instanceof(ReadableStream<Uint8Array>)
       .transform(stream => {
         return new EventStream(stream, rawEvent => {
+          if (rawEvent.data === "[DONE]") {
+            return { done: true, value: undefined };
+          }
           return {
             done: false,
             value: shared.IconStreamEvent$inboundSchema.parse(rawEvent),

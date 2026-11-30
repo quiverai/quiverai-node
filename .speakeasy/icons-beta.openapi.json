@@ -24928,7 +24928,8 @@
               "text/event-stream": {
                 "schema": {
                   "$ref": "#/components/schemas/IconStreamEvent"
-                }
+                },
+                "x-speakeasy-sse-sentinel": "[DONE]"
               }
             }
           },
@@ -28022,7 +28023,8 @@
               "text/event-stream": {
                 "schema": {
                   "$ref": "#/components/schemas/IconStreamEvent"
-                }
+                },
+                "x-speakeasy-sse-sentinel": "[DONE]"
               }
             }
           },

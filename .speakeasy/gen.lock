@@ -1,7 +1,7 @@
 lockVersion: 2.0.0
 id: 0f33c9fc-1c93-4296-9792-fbb1c4caef92
 management:
-  docChecksum: bc41d5ee5eb16582588b7dab8fab9d7b
+  docChecksum: 91ae9119aa5143b80ca49ad2c11f3902
   docVersion: 1.0.0
   speakeasyVersion: 1.805.0
   generationVersion: 2.954.8
@@ -11,9 +11,9 @@ management:
   installationURL: https://github.com/quiverai/quiverai-node
   published: true
 persistentEdits:
-  generation_id: d30301bf-e13e-4b99-a355-ddea62b8842c
-  pristine_commit_hash: e3b9c78852c6e7313d6c5638f26678df065a110f
-  pristine_tree_hash: dbeaf9f8a3443e270aa11ef0ce902f28b2be6cd4
+  generation_id: f7d70795-1356-4451-9bfa-13523ef98c0f
+  pristine_commit_hash: 3670653abddcfeee2771471f08f744662e184143
+  pristine_tree_hash: 4d449a96113079f9d54d94c5f8efa894cba5ae87
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -764,16 +764,16 @@ trackedFiles:
     pristine_git_object: 3ba529d1c3623779b951e9471c1a80e3481f42fa
   src/sdk/models/operations/editicon.ts:
     id: 5a7eca48c280
-    last_write_checksum: sha1:16104e4b908359d2307a186706604a623f20b5af
-    pristine_git_object: b9b7dcf4d474046e04f8fe0becacca7f5860d21d
+    last_write_checksum: sha1:f4e9e240ef7cb4eddc82be13f116f65fbfb5de74
+    pristine_git_object: 4609a53f46f92015499165c120ebeadb63bd1622
   src/sdk/models/operations/editsvg.ts:
     id: 72cf04be6f25
     last_write_checksum: sha1:4327b0570aab7c2b2c89f4169670b916ca32780a
     pristine_git_object: b8fc7ad0160b58c3cd8c25b161c82ec9d649b29a
   src/sdk/models/operations/generateicons.ts:
     id: f1eeef426dcf
-    last_write_checksum: sha1:6c340f24fd381d2ab828dab55261d47ee713c0ed
-    pristine_git_object: 94bf96eeb7f36e8688cadf760e0dce3fb8ab9668
+    last_write_checksum: sha1:59caacd5e703ed37997c9b6ebbe0856e7eceecf6
+    pristine_git_object: c681d1678a8472824c9fbdc6974d18ac4116cc44
   src/sdk/models/operations/generatesvg.ts:
     id: 3a7b0bd9e270
     last_write_checksum: sha1:47ead4ac090d57d6c8739ed3f4aaf63f101d0676

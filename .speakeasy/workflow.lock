@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:0b5a0303e726196487eb62ea0f5f8b3d556e266b6325228546991211d1a57124
         sourceBlobDigest: sha256:17414f377bf3e2898df331b90431449c740afdeaf1c93378711d0800f97a9240
         codeSamplesNamespace: open-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:1c0c95f739f4af6bc361c604c6781618ff75e9e1a8c44e8b2ca48ae3e6f5243f
+        codeSamplesRevisionDigest: sha256:f79c3b322e13987d859d48e4880fc17435edfeb27bf57eb3599f5979f0e87d9a
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: 1.805.0
