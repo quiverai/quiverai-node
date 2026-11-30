@@ -8,7 +8,7 @@ dotenv.config();
  * Example usage of the @quiverai/sdk SDK
  *
  * To run this example from the examples directory:
- * npm run build && npx tsx modelsGetModel.example.ts
+ * npm run build && npx tsx iconsGenerateIcons.example.ts
  */
 
 import { QuiverAI } from "@quiverai/sdk";
@@ -18,8 +18,17 @@ const quiverAI = new QuiverAI({
 });
 
 async function main() {
-  const result = await quiverAI.models.getModel({
-    model: "arrow-0.5",
+  const result = await quiverAI.icons.generateIcons({
+    iconGenerationRequest: {
+      attributes: null,
+      model: "LeBaron",
+      reasoningEffort: "medium",
+      style: {
+        references: null,
+      },
+      subjects: [],
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
 
   console.log(result);

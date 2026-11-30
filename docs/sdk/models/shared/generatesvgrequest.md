@@ -7,7 +7,12 @@ import { GenerateSVGRequest } from "@quiverai/sdk/sdk/models/shared";
 
 let value: GenerateSVGRequest = {
   attributes: {
-    viewBox: null,
+    viewBox: {
+      height: 512,
+      minX: 0,
+      minY: 0,
+      width: 512,
+    },
   },
   instructions: "Use a flat monochrome style with clean geometry.",
   maxOutputTokens: 4096,
