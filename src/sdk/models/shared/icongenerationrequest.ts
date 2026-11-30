@@ -37,7 +37,7 @@ export type IconGenerationRequestReasoningEffort = ClosedEnum<
   typeof IconGenerationRequestReasoningEffort
 >;
 
-export type IconGenerationRequestSettings = {
+export type Settings = {
   aspectRatio?: string | null | undefined;
   instructions?: string | null | undefined;
   maxOutputTokens?: number | null | undefined;
@@ -60,7 +60,7 @@ export type IconGenerationRequest = {
    */
   reasoningEffort?: IconGenerationRequestReasoningEffort | undefined;
   sRef?: string | null | undefined;
-  settings?: IconGenerationRequestSettings | null | undefined;
+  settings?: Settings | null | undefined;
   stream?: boolean | undefined;
   style?: IconStyleContract | null | undefined;
   subjects: Array<IconGenerationSubject>;
@@ -73,7 +73,7 @@ export const IconGenerationRequestReasoningEffort$outboundSchema:
   );
 
 /** @internal */
-export type IconGenerationRequestSettings$Outbound = {
+export type Settings$Outbound = {
   aspect_ratio?: string | null | undefined;
   instructions?: string | null | undefined;
   max_output_tokens?: number | null | undefined;
@@ -84,10 +84,10 @@ export type IconGenerationRequestSettings$Outbound = {
 };
 
 /** @internal */
-export const IconGenerationRequestSettings$outboundSchema: z.ZodType<
-  IconGenerationRequestSettings$Outbound,
+export const Settings$outboundSchema: z.ZodType<
+  Settings$Outbound,
   z.ZodTypeDef,
-  IconGenerationRequestSettings
+  Settings
 > = z.object({
   aspectRatio: z.nullable(z.string()).optional(),
   instructions: z.nullable(z.string()).optional(),
@@ -105,14 +105,8 @@ export const IconGenerationRequestSettings$outboundSchema: z.ZodType<
   });
 });
 
-export function iconGenerationRequestSettingsToJSON(
-  iconGenerationRequestSettings: IconGenerationRequestSettings,
-): string {
-  return JSON.stringify(
-    IconGenerationRequestSettings$outboundSchema.parse(
-      iconGenerationRequestSettings,
-    ),
-  );
+export function settingsToJSON(settings: Settings): string {
+  return JSON.stringify(Settings$outboundSchema.parse(settings));
 }
 
 /** @internal */
@@ -123,7 +117,7 @@ export type IconGenerationRequest$Outbound = {
   prompt?: string | undefined;
   reasoning_effort?: string | undefined;
   sRef?: string | null | undefined;
-  settings?: IconGenerationRequestSettings$Outbound | null | undefined;
+  settings?: Settings$Outbound | null | undefined;
   stream: boolean;
   style?: IconStyleContract$Outbound | null | undefined;
   subjects: Array<IconGenerationSubject$Outbound>;
@@ -142,9 +136,7 @@ export const IconGenerationRequest$outboundSchema: z.ZodType<
   reasoningEffort: IconGenerationRequestReasoningEffort$outboundSchema
     .optional(),
   sRef: z.nullable(z.string()).optional(),
-  settings: z.nullable(
-    z.lazy(() => IconGenerationRequestSettings$outboundSchema),
-  ).optional(),
+  settings: z.nullable(z.lazy(() => Settings$outboundSchema)).optional(),
   stream: z.boolean().default(false),
   style: z.nullable(IconStyleContract$outboundSchema).optional(),
   subjects: z.array(IconGenerationSubject$outboundSchema),

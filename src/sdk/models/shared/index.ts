@@ -8,8 +8,6 @@ export * from "./editsettings.js";
 export * from "./editsvgrequest.js";
 export * from "./fixedcreditmodelbilling.js";
 export * from "./generatesvgrequest.js";
-export * from "./iconeditrequest.js";
-export * from "./iconeditresponse.js";
 export * from "./icongenerationdocument.js";
 export * from "./icongenerationrequest.js";
 export * from "./icongenerationresponse.js";

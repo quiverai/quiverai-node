@@ -8,7 +8,7 @@ sources:
             - location: ./.speakeasy/svg-stream-forward-compat.overlay.yaml
         transformations:
             - filterOperations:
-                operations: createOpenResponse
+                operations: createOpenResponse,editIcon
                 exclude: true
             - removeUnused: true
         registry:

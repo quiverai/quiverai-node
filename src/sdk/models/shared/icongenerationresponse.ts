@@ -23,28 +23,26 @@ export type IconGenerationResponseReasoningEffort = ClosedEnum<
   typeof IconGenerationResponseReasoningEffort
 >;
 
-export const IconGenerationResponseServiceTier = {
+export const ServiceTier = {
   Default: "default",
   Fast: "fast",
 } as const;
-export type IconGenerationResponseServiceTier = ClosedEnum<
-  typeof IconGenerationResponseServiceTier
->;
+export type ServiceTier = ClosedEnum<typeof ServiceTier>;
 
-export type IconGenerationResponseInputTokensDetails = {
+export type InputTokensDetails = {
   cacheWriteTokens?: number | undefined;
   cachedTokens?: number | undefined;
 };
 
-export type IconGenerationResponseOutputTokensDetails = {
+export type OutputTokensDetails = {
   reasoningTokens?: number | undefined;
 };
 
-export type IconGenerationResponseUsage = {
+export type Usage = {
   inputTokens: number;
-  inputTokensDetails?: IconGenerationResponseInputTokensDetails | undefined;
+  inputTokensDetails?: InputTokensDetails | undefined;
   outputTokens: number;
-  outputTokensDetails?: IconGenerationResponseOutputTokensDetails | undefined;
+  outputTokensDetails?: OutputTokensDetails | undefined;
   totalTokens: number;
 };
 
@@ -55,9 +53,9 @@ export type IconGenerationResponse = {
   id: string;
   reasoningEffort?: IconGenerationResponseReasoningEffort | undefined;
   sRef: string | null;
-  serviceTier?: IconGenerationResponseServiceTier | undefined;
+  serviceTier?: ServiceTier | undefined;
   styleCreated: boolean;
-  usage?: IconGenerationResponseUsage | null | undefined;
+  usage?: Usage | null | undefined;
 };
 
 /** @internal */
@@ -67,13 +65,12 @@ export const IconGenerationResponseReasoningEffort$inboundSchema:
   );
 
 /** @internal */
-export const IconGenerationResponseServiceTier$inboundSchema: z.ZodNativeEnum<
-  typeof IconGenerationResponseServiceTier
-> = z.nativeEnum(IconGenerationResponseServiceTier);
+export const ServiceTier$inboundSchema: z.ZodNativeEnum<typeof ServiceTier> = z
+  .nativeEnum(ServiceTier);
 
 /** @internal */
-export const IconGenerationResponseInputTokensDetails$inboundSchema: z.ZodType<
-  IconGenerationResponseInputTokensDetails,
+export const InputTokensDetails$inboundSchema: z.ZodType<
+  InputTokensDetails,
   z.ZodTypeDef,
   unknown
 > = z.object({
@@ -86,25 +83,19 @@ export const IconGenerationResponseInputTokensDetails$inboundSchema: z.ZodType<
   });
 });
 
-export function iconGenerationResponseInputTokensDetailsFromJSON(
+export function inputTokensDetailsFromJSON(
   jsonString: string,
-): SafeParseResult<
-  IconGenerationResponseInputTokensDetails,
-  SDKValidationError
-> {
+): SafeParseResult<InputTokensDetails, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) =>
-      IconGenerationResponseInputTokensDetails$inboundSchema.parse(
-        JSON.parse(x),
-      ),
-    `Failed to parse 'IconGenerationResponseInputTokensDetails' from JSON`,
+    (x) => InputTokensDetails$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'InputTokensDetails' from JSON`,
   );
 }
 
 /** @internal */
-export const IconGenerationResponseOutputTokensDetails$inboundSchema: z.ZodType<
-  IconGenerationResponseOutputTokensDetails,
+export const OutputTokensDetails$inboundSchema: z.ZodType<
+  OutputTokensDetails,
   z.ZodTypeDef,
   unknown
 > = z.object({
@@ -115,54 +106,43 @@ export const IconGenerationResponseOutputTokensDetails$inboundSchema: z.ZodType<
   });
 });
 
-export function iconGenerationResponseOutputTokensDetailsFromJSON(
+export function outputTokensDetailsFromJSON(
   jsonString: string,
-): SafeParseResult<
-  IconGenerationResponseOutputTokensDetails,
-  SDKValidationError
-> {
+): SafeParseResult<OutputTokensDetails, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) =>
-      IconGenerationResponseOutputTokensDetails$inboundSchema.parse(
-        JSON.parse(x),
-      ),
-    `Failed to parse 'IconGenerationResponseOutputTokensDetails' from JSON`,
+    (x) => OutputTokensDetails$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'OutputTokensDetails' from JSON`,
   );
 }
 
 /** @internal */
-export const IconGenerationResponseUsage$inboundSchema: z.ZodType<
-  IconGenerationResponseUsage,
-  z.ZodTypeDef,
-  unknown
-> = z.object({
-  input_tokens: z.number().int(),
-  input_tokens_details: z.lazy(() =>
-    IconGenerationResponseInputTokensDetails$inboundSchema
-  ).optional(),
-  output_tokens: z.number().int(),
-  output_tokens_details: z.lazy(() =>
-    IconGenerationResponseOutputTokensDetails$inboundSchema
-  ).optional(),
-  total_tokens: z.number().int(),
-}).transform((v) => {
-  return remap$(v, {
-    "input_tokens": "inputTokens",
-    "input_tokens_details": "inputTokensDetails",
-    "output_tokens": "outputTokens",
-    "output_tokens_details": "outputTokensDetails",
-    "total_tokens": "totalTokens",
+export const Usage$inboundSchema: z.ZodType<Usage, z.ZodTypeDef, unknown> = z
+  .object({
+    input_tokens: z.number().int(),
+    input_tokens_details: z.lazy(() => InputTokensDetails$inboundSchema)
+      .optional(),
+    output_tokens: z.number().int(),
+    output_tokens_details: z.lazy(() => OutputTokensDetails$inboundSchema)
+      .optional(),
+    total_tokens: z.number().int(),
+  }).transform((v) => {
+    return remap$(v, {
+      "input_tokens": "inputTokens",
+      "input_tokens_details": "inputTokensDetails",
+      "output_tokens": "outputTokens",
+      "output_tokens_details": "outputTokensDetails",
+      "total_tokens": "totalTokens",
+    });
   });
-});
 
-export function iconGenerationResponseUsageFromJSON(
+export function usageFromJSON(
   jsonString: string,
-): SafeParseResult<IconGenerationResponseUsage, SDKValidationError> {
+): SafeParseResult<Usage, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) => IconGenerationResponseUsage$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'IconGenerationResponseUsage' from JSON`,
+    (x) => Usage$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'Usage' from JSON`,
   );
 }
 
@@ -179,10 +159,9 @@ export const IconGenerationResponse$inboundSchema: z.ZodType<
   reasoning_effort: IconGenerationResponseReasoningEffort$inboundSchema
     .optional(),
   sRef: z.nullable(z.string()),
-  service_tier: IconGenerationResponseServiceTier$inboundSchema.optional(),
+  service_tier: ServiceTier$inboundSchema.optional(),
   style_created: z.boolean(),
-  usage: z.nullable(z.lazy(() => IconGenerationResponseUsage$inboundSchema))
-    .optional(),
+  usage: z.nullable(z.lazy(() => Usage$inboundSchema)).optional(),
 }).transform((v) => {
   return remap$(v, {
     "reasoning_effort": "reasoningEffort",
