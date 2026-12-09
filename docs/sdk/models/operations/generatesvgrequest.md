@@ -8,11 +8,16 @@ import { GenerateSVGRequest } from "@quiverai/sdk/sdk/models/operations";
 let value: GenerateSVGRequest = {
   generateSVGRequest: {
     attributes: {
-      viewBox: null,
+      viewBox: {
+        height: 512,
+        minX: 0,
+        minY: 0,
+        width: 512,
+      },
     },
     instructions: "Use a flat monochrome style with clean geometry.",
     maxOutputTokens: 4096,
-    model: "XC90",
+    model: "ATS",
     presencePenalty: 0.2,
     prompt: "Generate an icon of a unicorn",
     reasoningEffort: "medium",

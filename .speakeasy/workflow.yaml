@@ -1,11 +1,13 @@
 workflowVersion: 1.0.0
-speakeasyVersion: latest
+speakeasyVersion: 1.805.0
 sources:
     OpenAPI:
         inputs:
-            - location: https://api.quiver.ai/v1/openapi.json
+            - location: ./.speakeasy/icons-beta.openapi.json
         overlays:
             - location: ./.speakeasy/svg-stream-forward-compat.overlay.yaml
+            - location: ./.speakeasy/keep-beta-type-names.overlay.yaml
+            - location: ./.speakeasy/docs-examples.overlay.yaml
         transformations:
             - filterOperations:
                 operations: createOpenResponse

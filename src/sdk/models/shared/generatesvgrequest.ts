@@ -34,6 +34,10 @@ export type GenerateSVGRequestReasoningEffort = ClosedEnum<
 
 export type GenerateSVGRequest = {
   /**
+   * Set to `true` to allow this request to save a new reusable Style when your organization and project permit it. Defaults to `false`.
+   */
+  allowStyles?: boolean | undefined;
+  /**
    * Optional SVG root attributes requested by the caller.
    */
   attributes?: SvgAttributes | null | undefined;
@@ -90,6 +94,7 @@ export const GenerateSVGRequestReasoningEffort$outboundSchema: z.ZodNativeEnum<
 
 /** @internal */
 export type GenerateSVGRequest$Outbound = {
+  allow_styles: boolean;
   attributes?: SvgAttributes$Outbound | null | undefined;
   instructions?: string | undefined;
   max_output_tokens?: number | undefined;
@@ -110,6 +115,7 @@ export const GenerateSVGRequest$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   GenerateSVGRequest
 > = z.object({
+  allowStyles: z.boolean().default(false),
   attributes: z.nullable(SvgAttributes$outboundSchema).optional(),
   instructions: z.string().optional(),
   maxOutputTokens: z.number().int().optional(),
@@ -124,6 +130,7 @@ export const GenerateSVGRequest$outboundSchema: z.ZodType<
   topP: z.nullable(z.number()).optional(),
 }).transform((v) => {
   return remap$(v, {
+    allowStyles: "allow_styles",
     maxOutputTokens: "max_output_tokens",
     presencePenalty: "presence_penalty",
     reasoningEffort: "reasoning_effort",

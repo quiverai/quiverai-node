@@ -1,0 +1,44 @@
+overlay: 1.0.0
+info:
+  title: Keep the 0.9.7-beta.0 type names after editIcon joins the surface
+  version: 1.0.0
+actions:
+  - target: $.components.schemas.IconGenerationRequest.properties.settings
+    update:
+      title: Settings
+  - target: $.components.schemas.IconGenerationResponse.properties.service_tier
+    update:
+      title: ServiceTier
+  - target: $.components.schemas.IconGenerationResponse.properties.usage
+    update:
+      title: Usage
+  - target: $.components.schemas.IconGenerationResponse.properties.usage.properties.input_tokens_details
+    update:
+      title: InputTokensDetails
+  - target: $.components.schemas.IconGenerationResponse.properties.usage.properties.output_tokens_details
+    update:
+      title: OutputTokensDetails
+  - target: $.components.schemas.StyleAttributes.properties.line_cap
+    update:
+      title: LineCap
+  - target: $.components.schemas.IconEditRequest.properties.settings
+    update:
+      title: IconEditRequestSettings
+  - target: $.components.schemas.IconEditResponse.properties.service_tier
+    update:
+      title: IconEditResponseServiceTier
+  - target: $.components.schemas.IconEditResponse.properties.usage
+    update:
+      title: IconEditResponseUsage
+  - target: $.components.schemas.IconEditResponse.properties.usage.properties.input_tokens_details
+    update:
+      title: IconEditResponseInputTokensDetails
+  - target: $.components.schemas.IconEditResponse.properties.usage.properties.output_tokens_details
+    update:
+      title: IconEditResponseOutputTokensDetails
+  - target: $.components.schemas.Stroke.properties.linecap
+    update:
+      title: StrokeLinecap
+  - target: $.components.schemas.Stroke.properties.linejoin
+    update:
+      title: StrokeLinejoin

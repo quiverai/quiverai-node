@@ -6,11 +6,17 @@ import { ClientSDK } from "../lib/sdks.js";
 import { AnimateSVG } from "./animatesvg.js";
 import { CreateSVGs } from "./createsvgs.js";
 import { EditSVG } from "./editsvg.js";
+import { Icons } from "./icons.js";
 import { Models } from "./models.js";
 import { Organization } from "./organization.js";
 import { VectorizeSVG } from "./vectorizesvg.js";
 
 export class QuiverAI extends ClientSDK {
+  private _icons?: Icons;
+  get icons(): Icons {
+    return (this._icons ??= new Icons(this._options));
+  }
+
   private _models?: Models;
   get models(): Models {
     return (this._models ??= new Models(this._options));
