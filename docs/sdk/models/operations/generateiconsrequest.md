@@ -15,17 +15,23 @@ let value: GenerateIconsRequest = {
         width: 512,
       },
     },
-    model: "Mercielago",
+    model: "Malibu",
     reasoningEffort: "medium",
     style: {
       references: [
         {
-          base64:
-            "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+          url: "https://example.com/uploads/reference1.png",
         },
       ],
     },
-    subjects: [],
+    subjects: [
+      {
+        image: {
+          url: "https://example.com/uploads/reference1.png",
+        },
+        text: "<value>",
+      },
+    ],
   },
   xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
 };

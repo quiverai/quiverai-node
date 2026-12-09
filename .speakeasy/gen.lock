@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 0f33c9fc-1c93-4296-9792-fbb1c4caef92
 management:
-  docChecksum: 42f1bfa8858fe71d342fa1faccde7f1b
+  docChecksum: d913ca7f43ba6bdc0b85d4e29e81d774
   docVersion: 1.0.0
   speakeasyVersion: 1.805.0
   generationVersion: 2.954.8
-  releaseVersion: 0.9.7-beta.0
-  configChecksum: b07d3a8b39a8235400296139084e0eda
+  releaseVersion: 0.9.7
+  configChecksum: f47152809a38a5d4ccd68389699a05d1
   repoURL: https://github.com/quiverai/quiverai-node.git
   installationURL: https://github.com/quiverai/quiverai-node
   published: true
 persistentEdits:
-  generation_id: f5d6725a-ecaf-4d6d-add4-c7ee5d8afc28
-  pristine_commit_hash: c41fa998ed45ad1f1ddb584ab77a18d2382fe433
-  pristine_tree_hash: 1dfc95f42e3b3a3a00adc8e29a6f7c296ca97b43
+  generation_id: 9c635cb7-3fa6-42a6-be6a-744069b6785e
+  pristine_commit_hash: 1cfbbadbdd4ede7177f4c25931eecda073b3b827
+  pristine_tree_hash: 22f5bc705285f8b036d51dd50d94ee5ef8ac7e28
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -25,6 +25,7 @@ features:
     deprecations: 2.81.1
     enumUnions: 0.1.0
     envVarSecurityUsage: 0.1.2
+    examples: 2.82.6
     globalSecurity: 2.82.16
     globalSecurityCallbacks: 0.1.0
     globalSecurityFlattening: 0.1.1
@@ -48,16 +49,16 @@ trackedFiles:
     pristine_git_object: 670ac0a62d7e568c9d44a14f5deafb8442a255d8
   FUNCTIONS.md:
     id: 21b9df02aaeb
-    last_write_checksum: sha1:3d99401e64ada1e52edb1e5fac8d37a9652ee564
-    pristine_git_object: fb61b7332700f193a9ae21448e9cf20138eb910a
+    last_write_checksum: sha1:880cdfabbe4cf945290b4afc1c5071d2eac61dd5
+    pristine_git_object: bffd835d5ef8738a2a69343a605cd386b364797e
   RUNTIMES.md:
     id: 620c490847b6
     last_write_checksum: sha1:e45b854f02c357cbcfdb8c3663000e8339e16505
     pristine_git_object: 27731c3b5ace66bedc454ed5acbe15075aacd3dc
   USAGE.md:
     id: 3aed33ce6e6f
-    last_write_checksum: sha1:e0a1a3cea74b9ef9d4e12874f01aff7500d957e7
-    pristine_git_object: 412371be3591e8df13b8f6f916f20a2d103fd029
+    last_write_checksum: sha1:8fd98ea6239f65fd95b53f2d4a3cac5e595bc5c9
+    pristine_git_object: 92d97b8b6e59c8d8bc26fad0f75ffd23caba8880
   docs/lib/utils/retryconfig.md:
     id: 0ce9707cb848
     last_write_checksum: sha1:bc4454e196fcd219f5a78da690375a884f5ed07b
@@ -82,6 +83,18 @@ trackedFiles:
     id: dae198ce7e44
     last_write_checksum: sha1:8f36fd1f43bbd28454a6b02b21736c867fdbb579
     pristine_git_object: 2d2646ccf6f6cde1bb7a3ceba3d51b15a0b3231a
+  docs/sdk/models/operations/editiconrequest.md:
+    id: 156e06f1ae2b
+    last_write_checksum: sha1:0308a25bf3517fe3a3082c5fd997fa90f8f596db
+    pristine_git_object: 81a300c7ad9a106ae325fef1994a9ad60cc8d14e
+  docs/sdk/models/operations/editiconresponse.md:
+    id: 22f218004436
+    last_write_checksum: sha1:7301d83b07f443a21f54fd710efd2eed96f2a0ae
+    pristine_git_object: 646a508c13748eed7d560b0f0a314328c2b1d788
+  docs/sdk/models/operations/editiconresponseresult.md:
+    id: 138c87fab7ff
+    last_write_checksum: sha1:b392a0b0885574be2e0dfd97a79f11a2571fa0c7
+    pristine_git_object: 089589a101b500b0eeedc9e6a120d722eb6599c0
   docs/sdk/models/operations/editsvgrequest.md:
     id: 127f67cc5efc
     last_write_checksum: sha1:ceb14879cda2a105822e18af4213099656a12397
@@ -96,8 +109,8 @@ trackedFiles:
     pristine_git_object: 3cf6a1ae974bbbc5035f8adbc4906532e987dc74
   docs/sdk/models/operations/generateiconsrequest.md:
     id: 21ce797914c7
-    last_write_checksum: sha1:01f2f2b334088624784617a15dce702e99975917
-    pristine_git_object: af0f1b1650849f595f8dc3faeaa2e81ab871ba27
+    last_write_checksum: sha1:98ca57ed9d593073a4e951095b88f185c93c2da5
+    pristine_git_object: 219a3d31f0030552efe480845e92c8cb3574e448
   docs/sdk/models/operations/generateiconsresponse.md:
     id: ec951e3e1aff
     last_write_checksum: sha1:be607004e34db4fde1842bb400260d2834db23b2
@@ -220,20 +233,56 @@ trackedFiles:
     pristine_git_object: efb845954c913026627ac0d2567dc19a837410d6
   docs/sdk/models/shared/generatesvgrequest.md:
     id: 5c17111bcc8d
-    last_write_checksum: sha1:196f66b68de5331bd94dbaaa84df285d0234e556
-    pristine_git_object: 4100d76c51e327630a1bd03fa27b2b7d0e9078ff
+    last_write_checksum: sha1:82bc28ab7fbc28b8040640ec36cbf8a2302dec64
+    pristine_git_object: 0128e5a9a51c35b5cd5fbd11ffa0cb7ff22ab007
   docs/sdk/models/shared/generatesvgrequestreasoningeffort.md:
     id: c59221ba2dd7
     last_write_checksum: sha1:1f228f403c4100a46d0cbfdc3ad3cf2c8578df3e
     pristine_git_object: 0acbf783673298b874777021699010f6d51d2390
+  docs/sdk/models/shared/iconeditrequest.md:
+    id: d02554683004
+    last_write_checksum: sha1:48c93510f11ab87ace12c36691e693bf7f33d02f
+    pristine_git_object: 80c10eac6a69644b01b45e479c792dc665e99000
+  docs/sdk/models/shared/iconeditrequestreasoningeffort.md:
+    id: a4226d479fe8
+    last_write_checksum: sha1:b0378ad2b68ba15e63c8595be20711c35fc3c0f8
+    pristine_git_object: b744f901a75e4c968041cebe76a92ea658a19918
+  docs/sdk/models/shared/iconeditrequestsettings.md:
+    id: aa2b6315d007
+    last_write_checksum: sha1:a3b1b2e8111dd9502b76548ca2dd6ddf0f6c1e08
+    pristine_git_object: b30a831b00087bef06b5687b2875dd0d93e31b7e
+  docs/sdk/models/shared/iconeditresponse.md:
+    id: dd92c3652bca
+    last_write_checksum: sha1:0ee9bd06e9c187714d24db68422b26ba13f8ef52
+    pristine_git_object: 0312f4ff9da2366965a7dc50831022663814aaf3
+  docs/sdk/models/shared/iconeditresponseinputtokensdetails.md:
+    id: 5d08c8d2b253
+    last_write_checksum: sha1:1774cf5752f0a5a9f1fe5c64dfcd8b946fd45b06
+    pristine_git_object: c19f00db288bee790fb2f56b188d150eb0ada422
+  docs/sdk/models/shared/iconeditresponseoutputtokensdetails.md:
+    id: ca9ece92afc0
+    last_write_checksum: sha1:874e4e748ae3fa3fff8b6174184b10590ba17952
+    pristine_git_object: 3f0dfedb81eaaf9f3a50ccbd14fd87eea2463674
+  docs/sdk/models/shared/iconeditresponsereasoningeffort.md:
+    id: d0fc4396b074
+    last_write_checksum: sha1:f1dab8d8c011baff56dee97f3a07aad0981c0156
+    pristine_git_object: 0994fb84f97ff693ed0ef6c69bf517696675888e
+  docs/sdk/models/shared/iconeditresponseservicetier.md:
+    id: f90c6a9f4bf6
+    last_write_checksum: sha1:57ca3278bad4f59f4925e12663a0cb28aeb0039e
+    pristine_git_object: 37d25f7fe4d12c76052060d1a359b115fcb5691c
+  docs/sdk/models/shared/iconeditresponseusage.md:
+    id: 177e7cbe2bfa
+    last_write_checksum: sha1:da162248063d6c7b11e7278324b808f66aea5f17
+    pristine_git_object: fa0770b63757a1dd9c0ea9d837e60c518fb9ed6e
   docs/sdk/models/shared/icongenerationdocument.md:
     id: f8f08566a784
     last_write_checksum: sha1:bee9bb616b9b20f4887ef0ff5ca247abbf690cd7
     pristine_git_object: d83eb2227ddb7e0c634cc52dbaa1ca0c35315f3b
   docs/sdk/models/shared/icongenerationrequest.md:
     id: c5cf6f92c29e
-    last_write_checksum: sha1:f114a319506fbb376410a4b2eb0a00ecbd1f49ea
-    pristine_git_object: 63c91d197eac98a6c3e7497910a8377a61ef97d8
+    last_write_checksum: sha1:4cc03ac9441166d0a94f8c64fdc72485565f1b11
+    pristine_git_object: 567adc276c1aa2776435bee379dcc21fc0f5d0e6
   docs/sdk/models/shared/icongenerationrequestreasoningeffort.md:
     id: 5201eb080700
     last_write_checksum: sha1:7921f7cd268e086fcb7da710d0d584a67877ea73
@@ -374,6 +423,18 @@ trackedFiles:
     id: d40dc096aca1
     last_write_checksum: sha1:8f6dd8bf2a06993c6378125f2a1cfe1a4406b09e
     pristine_git_object: 236e1bffc69c67d154f325bf54b796105dacead4
+  docs/sdk/models/shared/stroke.md:
+    id: a13bbd0376cd
+    last_write_checksum: sha1:1f90252ee4f0d001c07a43d3ba69001769c6dce8
+    pristine_git_object: 604ede58698f818dde5bf3dd29faedb66e85a89a
+  docs/sdk/models/shared/strokelinecap.md:
+    id: 5488d1005905
+    last_write_checksum: sha1:d229cba94409a2d6dbbe103c7d1dae8ca2993532
+    pristine_git_object: 91001375a4dd305778dec81f16528b46c0e06a8c
+  docs/sdk/models/shared/strokelinejoin.md:
+    id: a7ea6f4262a2
+    last_write_checksum: sha1:ba5ceafd22da089c2e7c63d2cf995841b47a79f5
+    pristine_git_object: 9858352b9bd2e3fa266e3ded59fc04f7d328a8cb
   docs/sdk/models/shared/styleattributes.md:
     id: 86ec60e18403
     last_write_checksum: sha1:565b5c4e5d7106d3b18805dc1da727fc978b03df
@@ -484,8 +545,8 @@ trackedFiles:
     pristine_git_object: 8c3d8428e3d977a17b4d431faedfdd68d33bb0fa
   docs/sdk/models/shared/vectorizesvgrequest.md:
     id: 5e6a1ab1ca22
-    last_write_checksum: sha1:fb07fcfb4c647b4170c5dc0d86ce9524d38390e9
-    pristine_git_object: 00afe5ea73e3784ed3cb6781e485d4ce574b9034
+    last_write_checksum: sha1:206ed1d3a0fcc32ba711cb45827672f629bcefb4
+    pristine_git_object: f13ffce9adcf5e96bf3355d951da87e4833aa143
   docs/sdk/models/shared/vectorizesvgrequestreasoningeffort.md:
     id: a611ace30226
     last_write_checksum: sha1:ab6b041c3e1cb6b0dda2a6d86b9140a14d1beb08
@@ -496,20 +557,20 @@ trackedFiles:
     pristine_git_object: fe1a1d2660149dda3d5847a48310ab59350f80c4
   docs/sdks/animatesvg/README.md:
     id: 1282482a15b1
-    last_write_checksum: sha1:9c9f62714141122ae53cb91d243cb8f796e8e979
-    pristine_git_object: 50bc205e58f8a91f45bf946f148f8ec3a2e91212
+    last_write_checksum: sha1:44e122ea04fd687a9737af6d3c54a6457d62d43a
+    pristine_git_object: fefb129f7601ee672bd51e61e8257a5ae732ea8f
   docs/sdks/createsvgs/README.md:
     id: 3037e9dee7b8
     last_write_checksum: sha1:1c67c76716ad2dc2cc418206a2c1fc224dffdb16
     pristine_git_object: 69ecfd7395315dd5789434202a147ba80b4f002f
   docs/sdks/editsvg/README.md:
     id: ef43b0a27e5f
-    last_write_checksum: sha1:4885a2c97853372b259c169362761ccb850e1c6b
-    pristine_git_object: 3cd0226d689e9dbc254816617d0b410f721d1972
+    last_write_checksum: sha1:fda6681718e19f3cb3e98335755669eb523b69a9
+    pristine_git_object: 4081c9ccaf5814779b119e68f5ec06089d7ef3fb
   docs/sdks/icons/README.md:
     id: cb8b7afb7ed4
-    last_write_checksum: sha1:72633727a7388f5912f66475cd05aec445f080eb
-    pristine_git_object: 8873c27181b8e965be6cd5c2e8b3ac898aee141d
+    last_write_checksum: sha1:e9fa48ced730593270c43be552113b0c9601ceb5
+    pristine_git_object: 5f1379fe98e5cbdef8b5e7dd2995fd2d7e0bbe0c
   docs/sdks/models/README.md:
     id: b35bdf4bc7ed
     last_write_checksum: sha1:e4c1bb2bcf24bb4aaa4b3ae3873c06dd7e5756bb
@@ -534,22 +595,22 @@ trackedFiles:
     id: 9d0f69d6e677
     last_write_checksum: sha1:f7b025dec7c8264861c2824e2a88ce3021a095c5
     pristine_git_object: 5b3618b73bdc8773eaa7165764794089fbd0f44b
-  examples/iconsGenerateIcons.example.ts:
-    id: 55873fb1c554
-    last_write_checksum: sha1:2e545b1e48ff2a029b27279ac5f6fae71104d0e6
-    pristine_git_object: 144258eee67504c7cd3d09c92cd5fb6181cc3151
+  examples/modelsGetModel.example.ts:
+    id: 048b0179863f
+    last_write_checksum: sha1:40bc929aebca6c451c5d1593a464d647cd3a208a
+    pristine_git_object: cdbab9d8656ed4bf1e8b1f20db07dff9b4903d21
   examples/package.json:
     id: c1d7b0ec8e7e
     last_write_checksum: sha1:2180ec5380d94f4efbc363ff43336472ea47ba2f
     pristine_git_object: cc173cc598005ddf714e2215e0304c0ab85583a9
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:72ef9c066c3ba49ad16bb6416b08283be093ab4a
-    pristine_git_object: 9a1974312b5deffc98fa36c6bad484327fd8bcd8
+    last_write_checksum: sha1:19d42ad4e5db9319d3070445ea96e5578801e572
+    pristine_git_object: d4a22e4b0dc48722891c4a3a1f1958f09777daf0
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:5c9782ca61e34f93f98f4a2a9e123fa7cbe10682
-    pristine_git_object: a801be93de33bb3d868ab79e69c8e8d272afa817
+    last_write_checksum: sha1:943cdbc8d537ccd52f1632537f187b3cda0c836a
+    pristine_git_object: 49d988e8c04752e628c2dff1db7a6dd2fd2f7ce3
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:f68eeda1706ded6626e158d7a1e7bda00e0e71e2
@@ -566,6 +627,10 @@ trackedFiles:
     id: 273d36776ca9
     last_write_checksum: sha1:4f41658c35c54258724e419a5be34a95b1dde55c
     pristine_git_object: bbe6758e9a3d379e0a67417faee567046df2429c
+  src/funcs/iconsEditIcon.ts:
+    id: e56a91609cd4
+    last_write_checksum: sha1:e9302b9629c84d27ac99d79d9b1eb77fe46b6b5f
+    pristine_git_object: f38722bf62647090071c8026b3d6c51e64c25a98
   src/funcs/iconsGenerateIcons.ts:
     id: 194bef43695a
     last_write_checksum: sha1:7c9ab488bc305e82bfb27607c536b6bcabd1e286
@@ -608,8 +673,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:4ccb25af2f9fb7f9d8addc52d891d569c82f65d8
-    pristine_git_object: b2a796cca79d90b6edc03d3a7a38d9710b110992
+    last_write_checksum: sha1:11d0e0d4d29cd8b7d1edcf0799c7a7aff9b911fc
+    pristine_git_object: e13ae0611cf9bce5c3e9f02d7880b3c4ce5ef8dd
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:a257d6f6108693db2197617c579400bc8f0da914
@@ -672,8 +737,8 @@ trackedFiles:
     pristine_git_object: b9f333828563a264827af012e2bb3b23a2918c77
   src/sdk/icons.ts:
     id: 0a96292df486
-    last_write_checksum: sha1:5e1944414c9c2292710f5edbd1ca32e5ccee1822
-    pristine_git_object: 548e97892e27ef795bce3e4135c7592af2aeea84
+    last_write_checksum: sha1:181a98bb050382382df8f5b4b99ba82fdbef7de8
+    pristine_git_object: c94fe4b60ad22117b8a024baaef6ede659edb56f
   src/sdk/index.ts:
     id: a857902a703f
     last_write_checksum: sha1:ed6d64f2a6135349aa8498b8d8cff9ba85c7fb8f
@@ -710,6 +775,10 @@ trackedFiles:
     id: 51dbd5a203a1
     last_write_checksum: sha1:e1447591a1a74a45ab7ea00c7aa7c33768864baf
     pristine_git_object: 3ba529d1c3623779b951e9471c1a80e3481f42fa
+  src/sdk/models/operations/editicon.ts:
+    id: 5a7eca48c280
+    last_write_checksum: sha1:f4e9e240ef7cb4eddc82be13f116f65fbfb5de74
+    pristine_git_object: 4609a53f46f92015499165c120ebeadb63bd1622
   src/sdk/models/operations/editsvg.ts:
     id: 72cf04be6f25
     last_write_checksum: sha1:4327b0570aab7c2b2c89f4169670b916ca32780a
@@ -732,8 +801,8 @@ trackedFiles:
     pristine_git_object: d0777296ed46ed20e3b757df7680a9775916e373
   src/sdk/models/operations/index.ts:
     id: b2864d0519d7
-    last_write_checksum: sha1:148593c2437125e3a58f33622ca0edecd60745ff
-    pristine_git_object: ae2094bf0cb00660f3deca6ca32d4d5dd032781b
+    last_write_checksum: sha1:121ea1abfacb13de3533331c808d4011f3bbbb59
+    pristine_git_object: 90f1e6ec65168f107824de556a2eb11f49884b31
   src/sdk/models/operations/listmodels.ts:
     id: 4bcd80c1aa2a
     last_write_checksum: sha1:e69e4b913f74d089061123b15db3273a38196bc6
@@ -764,16 +833,24 @@ trackedFiles:
     pristine_git_object: 4c813dd2a49882b09861c196d0109235d6fd9571
   src/sdk/models/shared/generatesvgrequest.ts:
     id: d0a0727cbb80
-    last_write_checksum: sha1:d6dd222e61aa3c9aa2230007e599c03b14b1c304
-    pristine_git_object: 38d9fca3ee1280c7dd24cd86bd38d290b27da130
+    last_write_checksum: sha1:1821019898bd2da7544e24b862ddeaf4a776cc1c
+    pristine_git_object: 28541d7329f5c2a66f020a5e1779879f9c5bde0d
+  src/sdk/models/shared/iconeditrequest.ts:
+    id: e12fea0f90c0
+    last_write_checksum: sha1:a627a6e754326dbad381353012cc661b8bb1d207
+    pristine_git_object: 654933be1ac5a3faab433a633d623906ae3baa8e
+  src/sdk/models/shared/iconeditresponse.ts:
+    id: 8f13f823d7e5
+    last_write_checksum: sha1:34dc8ddaaf52d48ec39348847b28359c8a011ca8
+    pristine_git_object: c95f96e709ee9bc2d67e9922870451a2e533e33c
   src/sdk/models/shared/icongenerationdocument.ts:
     id: 0ab3358d06c7
     last_write_checksum: sha1:fa1a4139b1aabcdad99384537b0edf6a6f52f2cd
     pristine_git_object: 6872d5229548d9ed84c9c7d73a12d8d95fc29800
   src/sdk/models/shared/icongenerationrequest.ts:
     id: bb82d45283ad
-    last_write_checksum: sha1:b4d9648556df3b3ae60dbdf31ff974d6e4e1a4d3
-    pristine_git_object: 463b890512083406893f62fdd13e3d3b1d779407
+    last_write_checksum: sha1:a13b812517cb8fe5ea9e17cfc960b7003e5e5bd8
+    pristine_git_object: 97c35d01370ff49c3e0bf067d4a4adbbc97412bd
   src/sdk/models/shared/icongenerationresponse.ts:
     id: e4ecbfce9f19
     last_write_checksum: sha1:2d145be8bb46d17a0c0fd1b41e12a873598214a2
@@ -808,8 +885,8 @@ trackedFiles:
     pristine_git_object: 9e2d538d2c6fe75de05df56ab1a0c0ed48448e6f
   src/sdk/models/shared/index.ts:
     id: e97e906e3c14
-    last_write_checksum: sha1:cdb601c0b1db4e5f62d6ac27672fe2438dac8e38
-    pristine_git_object: 796acc55068d90b6aa66a5e45186720edbbe22de
+    last_write_checksum: sha1:36f6e3799290c3014e0f1d64a41840915c464ea8
+    pristine_git_object: ee4ce377dfa401ab7bbeef580633f85d2decf9fa
   src/sdk/models/shared/listmodelsresponse.ts:
     id: d2d28dc575ca
     last_write_checksum: sha1:ef0b7f2e0d2143ef4f7e3482ec48ab9f6283c347
@@ -834,6 +911,10 @@ trackedFiles:
     id: 4a9790ed1c2f
     last_write_checksum: sha1:f54ff18620a0612537f0a766f9c493414b073f6b
     pristine_git_object: 0a76161c0e9e5361d53187bc1da027a4f99e651d
+  src/sdk/models/shared/stroke.ts:
+    id: 63b98845d848
+    last_write_checksum: sha1:bf985c960eb7ab387ffe5b050dcec289a95818ff
+    pristine_git_object: b048c72587d7d8d9561377e33c0ad1bb7a5d20fc
   src/sdk/models/shared/styleattributes.ts:
     id: 9113f4e23a1e
     last_write_checksum: sha1:b163bfc1195d08bf2814c9f604399bdd0b3bc8ad
@@ -896,8 +977,8 @@ trackedFiles:
     pristine_git_object: cecc87c964fcb80c8fbff5f6ae5e714c3a6314b7
   src/sdk/models/shared/vectorizesvgrequest.ts:
     id: 2ca683a025ca
-    last_write_checksum: sha1:d6a6c6d09f6d1c1cbef714c694bfe94345abdc32
-    pristine_git_object: 4ab36e6ace7d5cd93c1b773970a1489d33e64a5a
+    last_write_checksum: sha1:6035b21153f17f5d8bb7afd86169f4b6ff9ddf94
+    pristine_git_object: ec86b6ac405e2dd90a74171bf2b3e940dc3f9eb5
   src/sdk/organization.ts:
     id: 976de6f449fe
     last_write_checksum: sha1:fb69e07aa6afc69cce5ae754f3aee6720e5e8994
@@ -1450,7 +1531,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "200":
           application/json: {"created": 1704067200, "credits": 1, "data": [{"loop_period_ms": 1200, "mime_type": "image/svg+xml", "opening_animation_ms": 500, "svg": "<value>"}], "id": "resp_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}
@@ -1478,7 +1559,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "200":
           text/event-stream: {"data": {"credits": 25, "id": "svg_0A1B2C3D4E5F", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><style>@keyframes pulse{50%{opacity:.5}}</style><path style=\"animation:pulse 1s ease-in-out infinite\" d=\"M12 2l8 20H4z\"/></svg>", "type": "content", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}, "event": "content"}
@@ -1487,7 +1568,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "200":
           text/event-stream: {"data": {"id": "svg_0A1B2C3D4E5F", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2\"/></svg>", "type": "draft"}, "event": "draft"}
@@ -1496,7 +1577,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1507,7 +1588,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1518,7 +1599,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1529,7 +1610,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1540,7 +1621,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1551,7 +1632,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1562,7 +1643,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1573,7 +1654,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1584,7 +1665,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1595,7 +1676,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1606,7 +1687,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1617,7 +1698,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1628,7 +1709,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1639,7 +1720,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1650,7 +1731,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1661,7 +1742,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_output_tokens": 4096, "model": "Mercielago", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
+        application/json: {"max_output_tokens": 4096, "model": "arrow-2.5", "prompt": "Make the logo pulse gently", "reasoning_effort": "medium", "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}, "temperature": 0.4}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1673,7 +1754,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "V90", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": [{"url": "https://example.com/uploads/reference1.png"}], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": [{"url": "https://example.com/uploads/reference1.png"}], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}}
       responses:
         "200":
           application/json: {"created": 1704067200, "credits": 1, "data": [{"mime_type": "image/svg+xml", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}], "id": "resp_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}
@@ -1714,7 +1795,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"url": "https://example.com/uploads/source.svg"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1725,7 +1806,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1736,7 +1817,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "F-150", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1747,7 +1828,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "F-150", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1758,7 +1839,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1769,7 +1850,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1780,7 +1861,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1791,7 +1872,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "F-150", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1802,7 +1883,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "F-150", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1813,7 +1894,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1824,7 +1905,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1835,7 +1916,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1846,7 +1927,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1857,7 +1938,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "F-150", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1868,7 +1949,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "F-150", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": null, "stream": false, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1879,7 +1960,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"max_review_steps": 2, "model": "El Camino", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"max_review_steps": 2, "model": "arrow-2.5", "prompt": "Make the mark bolder and simplify the star points.", "reasoning_effort": "medium", "reference_images": ["https://example.com/uploads/reference1.png"], "settings": {"max_output_tokens": 4096, "orchestrator_max_output_tokens": 4096, "shallow_max_output_tokens": 2048, "temperature": 0.4}, "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -1902,7 +1983,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "arrow-2", "n": 1, "prompt": "Generate an icon of a unicorn", "stream": false}
+        application/json: {"allow_styles": false, "model": "arrow-2", "n": 1, "prompt": "Generate an icon of a unicorn", "stream": false}
       responses:
         "200":
           application/json: {"created": 1704067200, "credits": 1, "data": [{"mime_type": "image/svg+xml", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\">...</svg>"}], "id": "svg-abc123", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}
@@ -1964,7 +2045,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"instructions": "Use a flat monochrome style with rounded corners and clean geometry.", "max_output_tokens": 4096, "model": "arrow-2", "n": 2, "presence_penalty": 0.2, "prompt": "Generate a minimalist unicorn icon for a SaaS dashboard", "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "instructions": "Use a flat monochrome style with rounded corners and clean geometry.", "max_output_tokens": 4096, "model": "arrow-2", "n": 2, "presence_penalty": 0.2, "prompt": "Generate a minimalist unicorn icon for a SaaS dashboard", "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "200":
           application/json: {"created": 1704067200, "credits": 1, "data": [{"mime_type": "image/svg+xml", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\">...</svg>"}], "id": "svg-abc123", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}
@@ -1978,7 +2059,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"instructions": "Use flat monochrome geometry and keep them visually distinct.", "model": "arrow-2", "n": 2, "prompt": "Generate two minimalist unicorn badge variants", "stream": true}
+        application/json: {"allow_styles": false, "instructions": "Use flat monochrome geometry and keep them visually distinct.", "model": "arrow-2", "n": 2, "prompt": "Generate two minimalist unicorn badge variants", "stream": true}
       responses:
         "200":
           application/json: {"created": 1704067200, "credits": 1, "data": [{"mime_type": "image/svg+xml", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\">...</svg>"}], "id": "svg-abc123", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}
@@ -1991,7 +2072,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "200":
           text/event-stream: {"data": {"id": "svg_out_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N", "index": 1, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2\"/></svg>", "type": "draft", "update_type": "snapshot"}, "event": "draft"}
@@ -2000,7 +2081,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "200":
           text/event-stream: {"data": {"credits": 20, "id": "svg_out_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N", "index": 1, "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>", "type": "content", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}, "event": "content"}
@@ -2009,7 +2090,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2020,7 +2101,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2031,7 +2112,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2042,7 +2123,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2053,7 +2134,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2064,7 +2145,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2075,7 +2156,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2086,7 +2167,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2097,7 +2178,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2108,7 +2189,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2119,7 +2200,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2130,7 +2211,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2141,7 +2222,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2152,7 +2233,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2163,7 +2244,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2174,7 +2255,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "instructions": "Use a flat monochrome style with clean geometry.", "max_output_tokens": 4096, "model": "arrow-preview", "n": 1, "presence_penalty": 0.2, "prompt": "Generate an icon of a unicorn", "reasoning_effort": "medium", "references": [{"base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="}], "stream": false, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2186,7 +2267,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"auto_crop": true, "image": {"url": "https://example.com/uploads/logo.png"}, "model": "arrow-2", "stream": false}
+        application/json: {"allow_styles": false, "auto_crop": true, "image": {"url": "https://example.com/uploads/logo.png"}, "model": "arrow-2", "stream": false}
       responses:
         "200":
           application/json: {"created": 1704067200, "credits": 1, "data": [], "id": "svg-abc123", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}
@@ -2248,7 +2329,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"auto_crop": true, "image": {"url": "https://example.com/uploads/logo.png"}, "model": "arrow-2", "stream": true}
+        application/json: {"allow_styles": false, "auto_crop": true, "image": {"url": "https://example.com/uploads/logo.png"}, "model": "arrow-2", "stream": true}
       responses:
         "200":
           application/json: {"created": 1704067200, "credits": 1, "data": [], "id": "svg-abc123", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}
@@ -2261,7 +2342,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "200":
           text/event-stream: {"data": {"id": "svg_0A1B2C3D4E5F", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M2 2\"/></svg>", "type": "draft", "update_type": "snapshot"}, "event": "draft"}
@@ -2270,7 +2351,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "200":
           text/event-stream: {"data": {"credits": 15, "id": "svg_0A1B2C3D4E5F", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M5 5h14v14H5z\"/></svg>", "type": "content", "usage": {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}}, "event": "content"}
@@ -2279,7 +2360,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2290,7 +2371,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2301,7 +2382,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2312,7 +2393,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2323,7 +2404,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2334,7 +2415,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2345,7 +2426,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2356,7 +2437,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2367,7 +2448,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2378,7 +2459,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2389,7 +2470,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2400,7 +2481,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2411,7 +2492,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2422,7 +2503,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2433,7 +2514,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2444,7 +2525,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "auto_crop": true, "image": "https://example.com/uploads/reference1.png", "max_output_tokens": 4096, "model": "arrow-preview", "presence_penalty": 0.2, "reasoning_effort": "medium", "stream": false, "target_size": 1024, "temperature": 0.4, "top_p": 0.95}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2693,7 +2774,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2704,7 +2785,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2715,7 +2796,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2726,7 +2807,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2737,7 +2818,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2748,7 +2829,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2759,7 +2840,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2770,7 +2851,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2781,7 +2862,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2792,7 +2873,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2803,7 +2884,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2814,7 +2895,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2825,7 +2906,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2836,7 +2917,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2847,7 +2928,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2858,7 +2939,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2869,7 +2950,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"model": "F-150", "prompt": "<value>", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
+        application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "200":
           application/json: {"created": 543550, "id": "<id>", "svg": "<value>"}
@@ -2883,7 +2964,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "The request could not be accepted as sent. Check the request body and parameters against the API reference, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2894,7 +2975,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source must contain SVG markup", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2905,7 +2986,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source exceeds the allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2916,7 +2997,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Animation SVG source contains unsupported SVG content", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2927,7 +3008,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Remove the region field. To request US processing, use https://us.api.quiver.ai/v1 as your API base URL.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2938,7 +3019,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Invalid request body", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2949,7 +3030,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "An image in the request is invalid. Check its URL or encoded image data, then try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2960,7 +3041,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "max_output_tokens exceeds the selected model limit", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2971,7 +3052,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support SVG animation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2982,7 +3063,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Model does not support this operation", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -2993,7 +3074,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This endpoint does not store responses, so there is no earlier response to continue from. Replay the earlier items in input, and omit previous_response_id or send null.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -3004,7 +3085,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reasoning state is unavailable. Retry without the reasoning item.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -3015,7 +3096,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is empty. Its base64 value contains no data once whitespace is removed, so send the image's base64-encoded bytes or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -3026,7 +3107,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "This reference image is not valid base64, so it could not be decoded. Send the image's bytes as standard base64 with padding and no data: URL prefix, or remove the reference.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -3037,7 +3118,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Reference image base64 payload exceeds allowed size", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -3048,7 +3129,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "400":
           application/json: {"code": "invalid_request", "message": "Too many reference images. Reduce the number of reference images and try again.", "request_id": "550e8400-e29b-41d4-a716-446655440000", "status": 400}
@@ -3059,7 +3140,7 @@ examples:
         header:
           x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
       requestBody:
-        application/json: {"attributes": null, "auto_crop": true, "model": "LeBaron", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
+        application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "200":
           application/json: {"created": 298963, "data": [{"artwork_id": "<id>", "subject": "<value>", "svg": "<value>"}], "id": "<id>", "sRef": "<value>", "style_created": false}

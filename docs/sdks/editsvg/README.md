@@ -24,7 +24,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -68,7 +68,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -111,7 +111,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -148,7 +148,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -184,7 +184,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -221,7 +221,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -257,7 +257,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -301,7 +301,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -407,7 +407,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -451,7 +451,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -494,7 +494,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -538,7 +538,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -581,7 +581,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -627,7 +627,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -672,7 +672,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -716,7 +716,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -759,7 +759,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -796,7 +796,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -832,7 +832,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -869,7 +869,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -905,7 +905,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -949,7 +949,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -992,7 +992,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -1036,7 +1036,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -1079,7 +1079,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -1123,7 +1123,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -1166,7 +1166,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -1210,7 +1210,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "El Camino",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -1253,7 +1253,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -1290,7 +1290,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -1393,7 +1393,7 @@ async function run() {
   const result = await quiverAI.editSVG.editSVG({
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [
@@ -1430,7 +1430,7 @@ async function run() {
   const res = await editSVGEditSVG(quiverAI, {
     editSVGRequest: {
       maxReviewSteps: 2,
-      model: "F-150",
+      model: "arrow-2.5",
       prompt: "Make the mark bolder and simplify the star points.",
       reasoningEffort: "medium",
       referenceImages: [

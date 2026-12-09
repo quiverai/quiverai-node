@@ -6,9 +6,11 @@ sources:
             - location: ./.speakeasy/icons-beta.openapi.json
         overlays:
             - location: ./.speakeasy/svg-stream-forward-compat.overlay.yaml
+            - location: ./.speakeasy/keep-beta-type-names.overlay.yaml
+            - location: ./.speakeasy/docs-examples.overlay.yaml
         transformations:
             - filterOperations:
-                operations: createOpenResponse,editIcon
+                operations: createOpenResponse
                 exclude: true
             - removeUnused: true
         registry:

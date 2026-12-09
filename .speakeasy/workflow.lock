@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:0b5a0303e726196487eb62ea0f5f8b3d556e266b6325228546991211d1a57124
         sourceBlobDigest: sha256:17414f377bf3e2898df331b90431449c740afdeaf1c93378711d0800f97a9240
         codeSamplesNamespace: open-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:dd94fb2f126e86c5558bc23931861786cf64d154929a2f64b02f328ca0ce6b8f
+        codeSamplesRevisionDigest: sha256:7ccb003a8db6158f8baecb2b21e908d16ddfb371613926fd1d6b61fbb23f1e6e
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: 1.805.0
@@ -24,9 +24,11 @@ workflow:
                 - location: ./.speakeasy/icons-beta.openapi.json
             overlays:
                 - location: ./.speakeasy/svg-stream-forward-compat.overlay.yaml
+                - location: ./.speakeasy/keep-beta-type-names.overlay.yaml
+                - location: ./.speakeasy/docs-examples.overlay.yaml
             transformations:
                 - filterOperations:
-                    operations: createOpenResponse,editIcon
+                    operations: createOpenResponse
                     exclude: true
                 - removeUnused: true
             registry:

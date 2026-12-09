@@ -90,17 +90,8 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.icons.generateIcons({
-    iconGenerationRequest: {
-      attributes: null,
-      model: "LeBaron",
-      reasoningEffort: "medium",
-      style: {
-        references: null,
-      },
-      subjects: [],
-    },
-    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  const result = await quiverAI.models.getModel({
+    model: "arrow-0.5",
   });
 
   console.log(result);
@@ -131,15 +122,26 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.icons.generateIcons({
-    iconGenerationRequest: {
-      attributes: null,
-      model: "LeBaron",
-      reasoningEffort: "medium",
-      style: {
-        references: null,
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      attributes: {
+        viewBox: {
+          height: 512,
+          minX: 0,
+          minY: 0,
+          width: 512,
+        },
       },
-      subjects: [],
+      model: "arrow-2.5",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
@@ -172,6 +174,7 @@ run();
 
 ### [Icons](docs/sdks/icons/README.md)
 
+* [editIcon](docs/sdks/icons/README.md#editicon) - Edit icon
 * [generateIcons](docs/sdks/icons/README.md#generateicons) - Generate icons
 
 ### [Models](docs/sdks/models/README.md)
@@ -208,6 +211,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`animateSVGAnimateSVG`](docs/sdks/animatesvg/README.md#animatesvg) - SVG animation
 - [`createSVGsGenerateSVG`](docs/sdks/createsvgs/README.md#generatesvg) - Text to SVG
 - [`editSVGEditSVG`](docs/sdks/editsvg/README.md#editsvg) - SVG edit
+- [`iconsEditIcon`](docs/sdks/icons/README.md#editicon) - Edit icon
 - [`iconsGenerateIcons`](docs/sdks/icons/README.md#generateicons) - Generate icons
 - [`modelsGetModel`](docs/sdks/models/README.md#getmodel) - Get Model
 - [`modelsListModels`](docs/sdks/models/README.md#listmodels) - List Models
@@ -234,15 +238,26 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.icons.generateIcons({
-    iconGenerationRequest: {
-      attributes: null,
-      model: "LeBaron",
-      reasoningEffort: "medium",
-      style: {
-        references: null,
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      attributes: {
+        viewBox: {
+          height: 512,
+          minX: 0,
+          minY: 0,
+          width: 512,
+        },
       },
-      subjects: [],
+      model: "arrow-2.5",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
@@ -272,15 +287,26 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.icons.generateIcons({
-    iconGenerationRequest: {
-      attributes: null,
-      model: "LeBaron",
-      reasoningEffort: "medium",
-      style: {
-        references: null,
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      attributes: {
+        viewBox: {
+          height: 512,
+          minX: 0,
+          minY: 0,
+          width: 512,
+        },
       },
-      subjects: [],
+      model: "arrow-2.5",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   }, {
@@ -322,15 +348,26 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.icons.generateIcons({
-    iconGenerationRequest: {
-      attributes: null,
-      model: "LeBaron",
-      reasoningEffort: "medium",
-      style: {
-        references: null,
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      attributes: {
+        viewBox: {
+          height: 512,
+          minX: 0,
+          minY: 0,
+          width: 512,
+        },
       },
-      subjects: [],
+      model: "arrow-2.5",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
@@ -367,15 +404,26 @@ const quiverAI = new QuiverAI({
 
 async function run() {
   try {
-    const result = await quiverAI.icons.generateIcons({
-      iconGenerationRequest: {
-        attributes: null,
-        model: "LeBaron",
-        reasoningEffort: "medium",
-        style: {
-          references: null,
+    const result = await quiverAI.icons.editIcon({
+      iconEditRequest: {
+        attributes: {
+          viewBox: {
+            height: 512,
+            minX: 0,
+            minY: 0,
+            width: 512,
+          },
         },
-        subjects: [],
+        model: "arrow-2.5",
+        reasoningEffort: "medium",
+        references: [
+          {
+            url: "https://example.com/uploads/reference1.png",
+          },
+        ],
+        svgSource: {
+          base64: "PHN2Zy8+",
+        },
       },
       xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
     });
@@ -432,15 +480,26 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.icons.generateIcons({
-    iconGenerationRequest: {
-      attributes: null,
-      model: "LeBaron",
-      reasoningEffort: "medium",
-      style: {
-        references: null,
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      attributes: {
+        viewBox: {
+          height: 512,
+          minX: 0,
+          minY: 0,
+          width: 512,
+        },
       },
-      subjects: [],
+      model: "arrow-2.5",
+      reasoningEffort: "medium",
+      references: [
+        {
+          url: "https://example.com/uploads/reference1.png",
+        },
+      ],
+      svgSource: {
+        base64: "PHN2Zy8+",
+      },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });

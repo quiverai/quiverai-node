@@ -20,7 +20,7 @@ specific category of applications.
 
 ```typescript
 import { QuiverAICore } from "@quiverai/sdk/core.js";
-import { iconsGenerateIcons } from "@quiverai/sdk/funcs/iconsGenerateIcons.js";
+import { modelsGetModel } from "@quiverai/sdk/funcs/modelsGetModel.js";
 
 // Use `QuiverAICore` for best tree-shaking performance.
 // You can create one instance of it to use across an application.
@@ -29,23 +29,14 @@ const quiverAI = new QuiverAICore({
 });
 
 async function run() {
-  const res = await iconsGenerateIcons(quiverAI, {
-    iconGenerationRequest: {
-      attributes: null,
-      model: "LeBaron",
-      reasoningEffort: "medium",
-      style: {
-        references: null,
-      },
-      subjects: [],
-    },
-    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  const res = await modelsGetModel(quiverAI, {
+    model: "arrow-0.5",
   });
   if (res.ok) {
     const { value: result } = res;
     console.log(result);
   } else {
-    console.log("iconsGenerateIcons failed:", res.error);
+    console.log("modelsGetModel failed:", res.error);
   }
 }
 

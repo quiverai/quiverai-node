@@ -34,6 +34,10 @@ export type VectorizeSVGRequestReasoningEffort = ClosedEnum<
 
 export type VectorizeSVGRequest = {
   /**
+   * Set to `true` to allow this request to save a new reusable Style when your organization and project permit it. Defaults to `false`.
+   */
+  allowStyles?: boolean | undefined;
+  /**
    * Optional SVG root attributes requested by the caller.
    */
   attributes?: SvgAttributes | null | undefined;
@@ -86,6 +90,7 @@ export const VectorizeSVGRequestReasoningEffort$outboundSchema: z.ZodNativeEnum<
 
 /** @internal */
 export type VectorizeSVGRequest$Outbound = {
+  allow_styles: boolean;
   attributes?: SvgAttributes$Outbound | null | undefined;
   auto_crop: boolean;
   image: ImageInputReferenceInput$Outbound;
@@ -105,6 +110,7 @@ export const VectorizeSVGRequest$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   VectorizeSVGRequest
 > = z.object({
+  allowStyles: z.boolean().default(false),
   attributes: z.nullable(SvgAttributes$outboundSchema).optional(),
   autoCrop: z.boolean().default(false),
   image: ImageInputReferenceInput$outboundSchema,
@@ -118,6 +124,7 @@ export const VectorizeSVGRequest$outboundSchema: z.ZodType<
   topP: z.nullable(z.number()).optional(),
 }).transform((v) => {
   return remap$(v, {
+    allowStyles: "allow_styles",
     autoCrop: "auto_crop",
     maxOutputTokens: "max_output_tokens",
     presencePenalty: "presence_penalty",

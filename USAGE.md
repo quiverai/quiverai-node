@@ -7,17 +7,8 @@ const quiverAI = new QuiverAI({
 });
 
 async function run() {
-  const result = await quiverAI.icons.generateIcons({
-    iconGenerationRequest: {
-      attributes: null,
-      model: "LeBaron",
-      reasoningEffort: "medium",
-      style: {
-        references: null,
-      },
-      subjects: [],
-    },
-    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  const result = await quiverAI.models.getModel({
+    model: "arrow-0.5",
   });
 
   console.log(result);

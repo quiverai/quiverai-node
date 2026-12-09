@@ -49,6 +49,10 @@ export type Settings = {
 
 export type IconGenerationRequest = {
   /**
+   * Set to `true` to allow this request to save a new reusable Style when your organization and project permit it. Defaults to `false`.
+   */
+  allowStyles?: boolean | undefined;
+  /**
    * Optional SVG root attributes requested by the caller.
    */
   attributes?: SvgAttributes | null | undefined;
@@ -111,6 +115,7 @@ export function settingsToJSON(settings: Settings): string {
 
 /** @internal */
 export type IconGenerationRequest$Outbound = {
+  allow_styles: boolean;
   attributes?: SvgAttributes$Outbound | null | undefined;
   auto_crop: boolean;
   model: string;
@@ -129,6 +134,7 @@ export const IconGenerationRequest$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   IconGenerationRequest
 > = z.object({
+  allowStyles: z.boolean().default(false),
   attributes: z.nullable(SvgAttributes$outboundSchema).optional(),
   autoCrop: z.boolean().default(true),
   model: z.string(),
@@ -142,6 +148,7 @@ export const IconGenerationRequest$outboundSchema: z.ZodType<
   subjects: z.array(IconGenerationSubject$outboundSchema),
 }).transform((v) => {
   return remap$(v, {
+    allowStyles: "allow_styles",
     autoCrop: "auto_crop",
     reasoningEffort: "reasoning_effort",
   });

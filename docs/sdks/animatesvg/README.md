@@ -26,7 +26,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -61,7 +61,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -95,7 +95,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -130,7 +130,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -164,7 +164,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -199,7 +199,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -298,7 +298,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -333,7 +333,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -367,7 +367,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -402,7 +402,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -436,7 +436,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -471,7 +471,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -505,7 +505,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -540,7 +540,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -574,7 +574,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -609,7 +609,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -643,7 +643,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -678,7 +678,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -712,7 +712,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -747,7 +747,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -781,7 +781,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -816,7 +816,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -850,7 +850,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -885,7 +885,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -919,7 +919,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -954,7 +954,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -988,7 +988,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -1023,7 +1023,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -1057,7 +1057,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -1092,7 +1092,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -1126,7 +1126,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -1161,7 +1161,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -1195,7 +1195,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -1230,7 +1230,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -1264,7 +1264,7 @@ async function run() {
   const result = await quiverAI.animateSVG.animateSVG({
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {
@@ -1299,7 +1299,7 @@ async function run() {
   const res = await animateSVGAnimateSVG(quiverAI, {
     animateSVGRequest: {
       maxOutputTokens: 4096,
-      model: "Mercielago",
+      model: "arrow-2.5",
       prompt: "Make the logo pulse gently",
       reasoningEffort: "medium",
       svgSource: {

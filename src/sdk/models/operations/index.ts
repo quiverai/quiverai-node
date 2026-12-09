@@ -3,6 +3,7 @@
  */
 
 export * from "./animatesvg.js";
+export * from "./editicon.js";
 export * from "./editsvg.js";
 export * from "./generateicons.js";
 export * from "./generatesvg.js";
