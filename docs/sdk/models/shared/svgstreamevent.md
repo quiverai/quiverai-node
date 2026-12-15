@@ -10,10 +10,10 @@ Server-sent event (SSE) envelope for SVG streaming operations. Each SSE message 
 ```typescript
 const value: shared.SvgStreamEvent1 = {
   data: {
-    code: "request_timeout",
+    code: "operation_rate_limit_exceeded",
     message: "<value>",
     requestId: "<id>",
-    status: 886719,
+    status: 904062,
     type: "error",
   },
   event: "error",

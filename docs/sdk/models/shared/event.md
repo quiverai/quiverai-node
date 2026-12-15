@@ -11,5 +11,5 @@ let value: Event = "generating";
 ## Values
 
 ```typescript
-"generating" | "draft" | "content" | "error"
+"generating" | "draft" | "content"
 ```

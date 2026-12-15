@@ -1,4 +1,5 @@
 {
+  "openapi": "3.1.0",
   "info": {
     "contact": {
       "email": "support@quiver.ai",
@@ -9,7 +10,6 @@
     "title": "QuiverAI API",
     "version": "1.0.0"
   },
-  "openapi": "3.1.0",
   "security": [
     {
       "BearerAuth": []
@@ -262,7 +262,7 @@
               "svg": {
                 "type": "string",
                 "minLength": 1,
-                "maxLength": 200000,
+                "maxLength": 1000000,
                 "description": "Inline SVG markup to edit.",
                 "example": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2l8 20H4z\"/></svg>"
               },
@@ -827,7 +827,29 @@
           "model",
           "subjects"
         ],
-        "additionalProperties": false
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "sRef": {
+                    "type": "null"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "style": {
+                    "type": "null"
+                  }
+                }
+              }
+            ]
+          }
+        ]
       },
       "IconGenerationResponse": {
         "type": "object",
@@ -954,26 +976,112 @@
         "additionalProperties": false
       },
       "IconStreamEvent": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "data": {
+                "$ref": "#/components/schemas/IconStreamEventData"
+              },
+              "event": {
+                "type": "string",
+                "enum": [
+                  "generating",
+                  "draft",
+                  "content"
+                ]
+              }
+            },
+            "required": [
+              "data",
+              "event"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "data": {
+                "$ref": "#/components/schemas/PublicErrorSseEventData"
+              },
+              "event": {
+                "type": "string",
+                "enum": [
+                  "error"
+                ]
+              }
+            },
+            "required": [
+              "data",
+              "event"
+            ]
+          }
+        ]
+      },
+      "IconStreamEventData": {
         "type": "object",
         "properties": {
-          "data": {
-            "type": "object",
-            "additionalProperties": {}
+          "artwork_id": {
+            "type": "string",
+            "minLength": 1
           },
-          "event": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "index": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "description": "Zero-based output position. A single icon can have a null or omitted index."
+          },
+          "preview_kind": {
+            "type": "string",
+            "enum": [
+              "collection"
+            ]
+          },
+          "sRef": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "style_created": {
+            "type": "boolean"
+          },
+          "subject": {
+            "type": "string"
+          },
+          "svg": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "type": {
             "type": "string",
             "enum": [
               "generating",
               "draft",
-              "content",
-              "error"
+              "content"
             ]
+          },
+          "update_type": {
+            "type": "string",
+            "enum": [
+              "delta",
+              "snapshot"
+            ],
+            "description": "Append a delta to the previous draft SVG or replace it with a snapshot."
           }
         },
         "required": [
-          "data",
-          "event"
-        ]
+          "type"
+        ],
+        "additionalProperties": {}
       },
       "IconStyleContract": {
         "type": [
@@ -2873,6 +2981,7 @@
                         "type": {
                           "type": "string",
                           "enum": [
+                            "quiverai:icon_set_import",
                             "icon_set_import"
                           ]
                         }
@@ -3055,6 +3164,7 @@
                         "type": {
                           "type": "string",
                           "enum": [
+                            "quiverai:icon_set_import",
                             "icon_set_import"
                           ]
                         }
@@ -3220,6 +3330,7 @@
                         "type": {
                           "type": "string",
                           "enum": [
+                            "quiverai:icon_set_import",
                             "icon_set_import"
                           ]
                         }
@@ -4593,7 +4704,7 @@
                     "type": {
                       "type": "string",
                       "enum": [
-                        "icon_set_import"
+                        "quiverai:icon_set_import"
                       ]
                     }
                   },
@@ -4775,7 +4886,7 @@
                     "type": {
                       "type": "string",
                       "enum": [
-                        "icon_set_import"
+                        "quiverai:icon_set_import"
                       ]
                     }
                   },
@@ -4940,7 +5051,7 @@
                     "type": {
                       "type": "string",
                       "enum": [
-                        "icon_set_import"
+                        "quiverai:icon_set_import"
                       ]
                     }
                   },
@@ -7326,7 +7437,7 @@
           "base64": {
             "type": "string",
             "minLength": 1,
-            "maxLength": 1066668,
+            "maxLength": 5333336,
             "description": "Base64-encoded SVG payload.",
             "example": "PHN2Zy8+"
           }
@@ -7784,7 +7895,7 @@
   "paths": {
     "/v1/icons/edits": {
       "post": {
-        "description": "Edits one icon SVG from an existing SVG source. Set at least one of `prompt`, `stroke`, or `attributes.viewBox`. Use `prompt` for an instruction such as changing the background, or `stroke` to set exact stroke values. Send `prompt` and `stroke` in separate requests. Set `attributes.viewBox` to resize the icon on its own or with either edit.",
+        "description": "Edits one icon SVG from an existing SVG source. Set at least one of `prompt`, `stroke`, or `attributes.viewBox`. Use `prompt` for an instruction such as changing the background, or `stroke` to set exact stroke values. Send `prompt` and `stroke` in separate requests. Set `attributes.viewBox` to resize the icon on its own or with either edit. Pass a saved `sRef` to reuse its style. If your organization has no access to a model that supports Icons, the API returns 404 `invalid_request`. If your organization has access but your key excludes the requested operation or model, the API returns 403.",
         "operationId": "editIcon",
         "security": [
           {
@@ -7814,6 +7925,19 @@
           "required": true,
           "content": {
             "application/json": {
+              "examples": {
+                "edit": {
+                  "summary": "Edit an icon with a prompt",
+                  "value": {
+                    "model": "arrow-2.5",
+                    "prompt": "Make the outline rounder",
+                    "stream": false,
+                    "svg_source": {
+                      "url": "https://example.com/uploads/icon.svg"
+                    }
+                  }
+                }
+              },
               "schema": {
                 "$ref": "#/components/schemas/IconEditRequest"
               }
@@ -10879,7 +11003,7 @@
     },
     "/v1/icons/generations": {
       "post": {
-        "description": "Generates one or more icon SVGs from subject prompts and optional style data.",
+        "description": "Generates one or more icon SVGs from subject prompts. Use `style` to describe a shared look for all subjects or `sRef` to reuse a saved style. Only one of `style` and `sRef` can be non-null. Set `allow_styles` to `true` to request a saved style. If your storage policy permits the save, reuse the returned `sRef` in later requests. If your organization has no access to a model that supports Icons, the API returns 404 `invalid_request`. If your organization has access but your key excludes the requested operation or model, the API returns 403.",
         "operationId": "generateIcons",
         "security": [
           {
@@ -10909,6 +11033,63 @@
           "required": true,
           "content": {
             "application/json": {
+              "examples": {
+                "generate": {
+                  "summary": "Generate a set of icons",
+                  "value": {
+                    "model": "arrow-2.5",
+                    "prompt": "Rounded monochrome line icons for a work dashboard",
+                    "stream": false,
+                    "subjects": [
+                      {
+                        "text": "Inbox"
+                      },
+                      {
+                        "text": "Calendar"
+                      }
+                    ]
+                  }
+                },
+                "inlineStyle": {
+                  "summary": "Generate two icons with a shared inline style",
+                  "value": {
+                    "model": "arrow-2.5",
+                    "stream": false,
+                    "style": {
+                      "attributes": {
+                        "line_cap": "round",
+                        "outline_solid": "outline",
+                        "stroke_width": 2,
+                        "viewbox_size": 24
+                      },
+                      "prompt": "Simple dashboard icons with rounded corners and generous spacing"
+                    },
+                    "subjects": [
+                      {
+                        "text": "Inbox"
+                      },
+                      {
+                        "text": "Calendar"
+                      }
+                    ]
+                  }
+                },
+                "stream": {
+                  "summary": "Stream a set of icons",
+                  "value": {
+                    "model": "arrow-2.5",
+                    "stream": true,
+                    "subjects": [
+                      {
+                        "text": "Bicycle"
+                      },
+                      {
+                        "text": "Helmet"
+                      }
+                    ]
+                  }
+                }
+              },
               "schema": {
                 "$ref": "#/components/schemas/IconGenerationRequest"
               }
@@ -10917,7 +11098,7 @@
         },
         "responses": {
           "200": {
-            "description": "When `stream` is false, returns generated icon SVGs and style metadata. When `stream` is true, returns Server-Sent Events containing icon SVG content events and ending with `data: [DONE]`.",
+            "description": "When `stream` is false, returns generated icon SVGs. When `stream` is true, returns Server-Sent Events containing icon SVG content events and ending with `data: [DONE]`.",
             "headers": {
               "X-RateLimit-Dimension": {
                 "description": "Capacity dimension of the binding ceiling described by the rate-limit headers.",

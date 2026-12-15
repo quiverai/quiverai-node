@@ -8,6 +8,7 @@ import { safeParse } from "../../../lib/schemas.js";
 import { ClosedEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
+import { Type, Type$inboundSchema } from "./type.js";
 
 export const PublicErrorSseEventDataCode = {
   InvalidRequest: "invalid_request",
@@ -34,11 +35,6 @@ export type PublicErrorSseEventDataCode = ClosedEnum<
   typeof PublicErrorSseEventDataCode
 >;
 
-export const Type = {
-  Error: "error",
-} as const;
-export type Type = ClosedEnum<typeof Type>;
-
 export type PublicErrorSseEventData = {
   code: PublicErrorSseEventDataCode;
   message: string;
@@ -56,11 +52,6 @@ export type PublicErrorSseEventData = {
 export const PublicErrorSseEventDataCode$inboundSchema: z.ZodNativeEnum<
   typeof PublicErrorSseEventDataCode
 > = z.nativeEnum(PublicErrorSseEventDataCode);
-
-/** @internal */
-export const Type$inboundSchema: z.ZodNativeEnum<typeof Type> = z.nativeEnum(
-  Type,
-);
 
 /** @internal */
 export const PublicErrorSseEventData$inboundSchema: z.ZodType<
