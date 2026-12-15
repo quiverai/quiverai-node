@@ -1,7 +1,7 @@
 lockVersion: 2.0.0
 id: 0f33c9fc-1c93-4296-9792-fbb1c4caef92
 management:
-  docChecksum: d913ca7f43ba6bdc0b85d4e29e81d774
+  docChecksum: d714caaa100c8bb3d68280a2c98b0df8
   docVersion: 1.0.0
   speakeasyVersion: 1.805.0
   generationVersion: 2.954.8
@@ -11,9 +11,9 @@ management:
   installationURL: https://github.com/quiverai/quiverai-node
   published: true
 persistentEdits:
-  generation_id: 9c635cb7-3fa6-42a6-be6a-744069b6785e
-  pristine_commit_hash: 1cfbbadbdd4ede7177f4c25931eecda073b3b827
-  pristine_tree_hash: 22f5bc705285f8b036d51dd50d94ee5ef8ac7e28
+  generation_id: 0686a547-af63-4669-ad31-717e9cf7ca51
+  pristine_commit_hash: aa1e95389ee49b019a7c75fcd1b401adcec7fdfa
+  pristine_tree_hash: c5c944f35700aab445a413734b11f1c63470f238
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -217,8 +217,8 @@ trackedFiles:
     pristine_git_object: 335732547eafb962c28f2d28769609ccb78b505d
   docs/sdk/models/shared/event.md:
     id: f90780173068
-    last_write_checksum: sha1:a4be75125279c362c3f08f105fd127b6946992b1
-    pristine_git_object: 5f63bc5e377584fce308d9425ecf5145aa841eb1
+    last_write_checksum: sha1:d6e3ba29107a689f01868fee6dfea937e1d7e005
+    pristine_git_object: 263379dc95b1b94276883b272718b7a183476196
   docs/sdk/models/shared/five.md:
     id: 5179c5dd3f5c
     last_write_checksum: sha1:2ad7de234d427076d312bcef88f2d7baaa439553
@@ -301,8 +301,32 @@ trackedFiles:
     pristine_git_object: 1db8a0b678546dcdb6822bbf2761ce2f868f96d5
   docs/sdk/models/shared/iconstreamevent.md:
     id: 68c2a566ef9e
-    last_write_checksum: sha1:2b4588f92f62c2676110db802df127c0764667d2
-    pristine_git_object: 7e21a6004afeca01c726e1d471832e1d735e3812
+    last_write_checksum: sha1:9944afe655d481679e093e7bbfdf00c0f851e7dc
+    pristine_git_object: cef7161e3a215e997afe0654e5460d7c7a4c4c1b
+  docs/sdk/models/shared/iconstreamevent1.md:
+    id: 939ed4dfd614
+    last_write_checksum: sha1:02e176ce26574f782ca5ab23521b3c9c20131171
+    pristine_git_object: 8421754350f33e0983d08b4558170bac1478aa58
+  docs/sdk/models/shared/iconstreamevent2.md:
+    id: a807004ed422
+    last_write_checksum: sha1:12160c7aacda096dbb4eaf2bbce12edf1662bb0b
+    pristine_git_object: b735234ba5d138a2c0eafc1196a009218f44457d
+  docs/sdk/models/shared/iconstreameventdata.md:
+    id: d2a49748c8c7
+    last_write_checksum: sha1:e8fc590a7db3475e5c9543ca591a2a454a804f4d
+    pristine_git_object: e02e274bfa55c3a9a68f4c7319f9bb8fbf6d96a3
+  docs/sdk/models/shared/iconstreameventdatapreviewkind.md:
+    id: e372ee51a447
+    last_write_checksum: sha1:93b39fc931eebcbc0a98f3c4ba001b53a2831ccc
+    pristine_git_object: e6fb830a26c021172c8d2f84d20af4df0bafcf12
+  docs/sdk/models/shared/iconstreameventdatatype.md:
+    id: 828443f57324
+    last_write_checksum: sha1:eb8fec5bb30d22bce82f9658a83983c4832d8668
+    pristine_git_object: b5fa3f3947c8052967f43ef72177d72199bcb257
+  docs/sdk/models/shared/iconstreameventdataupdatetype.md:
+    id: 3b3b02bd2334
+    last_write_checksum: sha1:d47d130264912573e60f3f25945ef9eb89e76dfa
+    pristine_git_object: 140e2b76dfc0bfa7635fa2522021d7892919beb6
   docs/sdk/models/shared/iconstylecontract.md:
     id: 9c6d1e786da8
     last_write_checksum: sha1:c146db2eb6db39dec64708496d7e1102df4177f6
@@ -493,12 +517,12 @@ trackedFiles:
     pristine_git_object: fbc34383c1354a6a7bd7cd3a38cfe6e0867c4feb
   docs/sdk/models/shared/svgstreamevent.md:
     id: a1262b400078
-    last_write_checksum: sha1:af85971180c9b5b972671c8c7898f64eb3ca2019
-    pristine_git_object: f349d4507e48d7da9c90832d7a6ec35c6150a7ae
+    last_write_checksum: sha1:391bcedf5375cb200957f8bf29e007ccbf8ea26c
+    pristine_git_object: f4751f908b76325cf36ceac5e4118fabe7336193
   docs/sdk/models/shared/svgstreamevent1.md:
     id: ead86c79ea5b
-    last_write_checksum: sha1:912a6aa5bbafe56bfcac15a845ca9f799f233534
-    pristine_git_object: e3da45f1358cd37de4642d4b8d71c95fb5356e79
+    last_write_checksum: sha1:23ed94d91f224a36bab5ba9773b51c9ad9a31734
+    pristine_git_object: 26f60fb69e88fb6e70e02b73c05d7b468cece433
   docs/sdk/models/shared/svgstreamevent2.md:
     id: d844906037a7
     last_write_checksum: sha1:13ee843381ff95a159003349fdce415aebc68503
@@ -569,8 +593,8 @@ trackedFiles:
     pristine_git_object: 4081c9ccaf5814779b119e68f5ec06089d7ef3fb
   docs/sdks/icons/README.md:
     id: cb8b7afb7ed4
-    last_write_checksum: sha1:e9fa48ced730593270c43be552113b0c9601ceb5
-    pristine_git_object: 5f1379fe98e5cbdef8b5e7dd2995fd2d7e0bbe0c
+    last_write_checksum: sha1:078ffaa63242d9962128f1f3e43f545fc63f30ea
+    pristine_git_object: cdf002b2f7a5835d1dbb797111adc0994cf1de1b
   docs/sdks/models/README.md:
     id: b35bdf4bc7ed
     last_write_checksum: sha1:e4c1bb2bcf24bb4aaa4b3ae3873c06dd7e5756bb
@@ -629,12 +653,12 @@ trackedFiles:
     pristine_git_object: bbe6758e9a3d379e0a67417faee567046df2429c
   src/funcs/iconsEditIcon.ts:
     id: e56a91609cd4
-    last_write_checksum: sha1:e9302b9629c84d27ac99d79d9b1eb77fe46b6b5f
-    pristine_git_object: f38722bf62647090071c8026b3d6c51e64c25a98
+    last_write_checksum: sha1:ceb25319240ad9e95c47a8cb89f3382b77c9b39b
+    pristine_git_object: 4432e6a2cedcda587c90e77536b8a58afa7b2e9d
   src/funcs/iconsGenerateIcons.ts:
     id: 194bef43695a
-    last_write_checksum: sha1:7c9ab488bc305e82bfb27607c536b6bcabd1e286
-    pristine_git_object: 396785a94047dcc1f0b7365f478b02519d155ff9
+    last_write_checksum: sha1:141b37855d4c1ff3389ae7c030c2cf7ba5b0f8c7
+    pristine_git_object: 574ce35dffd4a3c0ab6f545b7b55854ab915a5f0
   src/funcs/modelsGetModel.ts:
     id: 3c8e1af6fdc2
     last_write_checksum: sha1:0c0221efccfe35280c10caa5eeadcecfc7d204fc
@@ -737,8 +761,8 @@ trackedFiles:
     pristine_git_object: b9f333828563a264827af012e2bb3b23a2918c77
   src/sdk/icons.ts:
     id: 0a96292df486
-    last_write_checksum: sha1:181a98bb050382382df8f5b4b99ba82fdbef7de8
-    pristine_git_object: c94fe4b60ad22117b8a024baaef6ede659edb56f
+    last_write_checksum: sha1:4717b36cef781bc72bffdf0bf9df04659cf63454
+    pristine_git_object: 5df153cb29d023fea376ffda1364a6ec79226a21
   src/sdk/index.ts:
     id: a857902a703f
     last_write_checksum: sha1:ed6d64f2a6135349aa8498b8d8cff9ba85c7fb8f
@@ -861,8 +885,12 @@ trackedFiles:
     pristine_git_object: b6a302c778d1cf64ef5d520edf82fdf4bed19e52
   src/sdk/models/shared/iconstreamevent.ts:
     id: bf169b1c31e1
-    last_write_checksum: sha1:1403e2150e893cf3fef51e84a058660ffbce3bf0
-    pristine_git_object: 3f2b13fbb74a353b05a2c9844617317f3525829a
+    last_write_checksum: sha1:70988ca27ba38b008fd79cdff2fc91313949f183
+    pristine_git_object: 8d129d9c5b72f76665f22647138da6155aca7290
+  src/sdk/models/shared/iconstreameventdata.ts:
+    id: c00d74368792
+    last_write_checksum: sha1:e2676a61c04f78dca98060a55988a21b5c0637b9
+    pristine_git_object: f06fc1ac57e9d37cfb6940e28c800736899a1487
   src/sdk/models/shared/iconstylecontract.ts:
     id: dfcdd67bc75b
     last_write_checksum: sha1:51f7bc177db3070bdea94c3a6735747a64d1aeae
@@ -885,8 +913,8 @@ trackedFiles:
     pristine_git_object: 9e2d538d2c6fe75de05df56ab1a0c0ed48448e6f
   src/sdk/models/shared/index.ts:
     id: e97e906e3c14
-    last_write_checksum: sha1:36f6e3799290c3014e0f1d64a41840915c464ea8
-    pristine_git_object: ee4ce377dfa401ab7bbeef580633f85d2decf9fa
+    last_write_checksum: sha1:d68819b924d8c46fa62a88c9ffd8b0f851dc7199
+    pristine_git_object: c6d4bed12dbba878394b6d9a45d24c79e186e1bf
   src/sdk/models/shared/listmodelsresponse.ts:
     id: d2d28dc575ca
     last_write_checksum: sha1:ef0b7f2e0d2143ef4f7e3482ec48ab9f6283c347
@@ -905,8 +933,8 @@ trackedFiles:
     pristine_git_object: d247e571471a3959efd628b9a5dff2d444d8210c
   src/sdk/models/shared/publicerrorsseeventdata.ts:
     id: 5ee172bb386a
-    last_write_checksum: sha1:d53f82b82173444822a3b4f41e27c86d9c11f42c
-    pristine_git_object: 331a0bf02d1265d3c2fff1f10c04a494d9d4de1d
+    last_write_checksum: sha1:7f24bf04af01fb859f2629092f17f25a3015778c
+    pristine_git_object: 9f5d4bbae503397e939de68a8e86d580da664bf7
   src/sdk/models/shared/security.ts:
     id: 4a9790ed1c2f
     last_write_checksum: sha1:f54ff18620a0612537f0a766f9c493414b073f6b
@@ -975,6 +1003,10 @@ trackedFiles:
     id: 5b5a0fe3c197
     last_write_checksum: sha1:bb914c20b8cbe7c11d5a0c16821f5f5217320f8f
     pristine_git_object: cecc87c964fcb80c8fbff5f6ae5e714c3a6314b7
+  src/sdk/models/shared/type.ts:
+    id: 41b867379f3b
+    last_write_checksum: sha1:480b696a406de4fa8f98e2ccf7898c6e1d04247f
+    pristine_git_object: 1369fbb1b6b177910a1f0f8f6aa1c0250e3547fb
   src/sdk/models/shared/vectorizesvgrequest.ts:
     id: 2ca683a025ca
     last_write_checksum: sha1:6035b21153f17f5d8bb7afd86169f4b6ff9ddf94
@@ -2953,11 +2985,24 @@ examples:
         application/json: {"allow_styles": false, "attributes": {"viewBox": {"height": 512, "minX": 0, "minY": 0, "width": 512}}, "model": "arrow-2.5", "reasoning_effort": "medium", "references": [{"url": "https://example.com/uploads/reference1.png"}], "stream": false, "svg_source": {"base64": "PHN2Zy8+"}}
       responses:
         "200":
-          application/json: {"created": 543550, "id": "<id>", "svg": "<value>"}
+          application/json: {"created": 469006, "id": "<id>", "svg": "<value>"}
         "400":
-          application/json: {"code": "invalid_api_key", "message": "<value>", "request_id": "<id>", "status": 79183}
+          application/json: {"code": "model_error", "message": "<value>", "request_id": "<id>", "status": 263375}
         "500":
-          application/json: {"code": "invalid_api_key", "message": "<value>", "request_id": "<id>", "status": 79183}
+          application/json: {"code": "model_error", "message": "<value>", "request_id": "<id>", "status": 263375}
+    edit:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"allow_styles": false, "model": "arrow-2.5", "prompt": "Make the outline rounder", "stream": false, "svg_source": {"url": "https://example.com/uploads/icon.svg"}}
+      responses:
+        "200":
+          application/json: {"created": 469006, "id": "<id>", "svg": "<value>"}
+        "400":
+          application/json: {"code": "model_error", "message": "<value>", "request_id": "<id>", "status": 263375}
+        "500":
+          application/json: {"code": "model_error", "message": "<value>", "request_id": "<id>", "status": 263375}
   generateIcons:
     invalid_request:
       parameters:
@@ -3143,10 +3188,49 @@ examples:
         application/json: {"allow_styles": false, "attributes": null, "auto_crop": true, "model": "arrow-2.5", "reasoning_effort": "medium", "stream": false, "style": {"references": null}, "subjects": []}
       responses:
         "200":
-          application/json: {"created": 298963, "data": [{"artwork_id": "<id>", "subject": "<value>", "svg": "<value>"}], "id": "<id>", "sRef": "<value>", "style_created": false}
+          application/json: {"created": 49620, "data": [{"artwork_id": "<id>", "subject": "<value>", "svg": "<value>"}], "id": "<id>", "sRef": "<value>", "style_created": true}
         "400":
-          application/json: {"code": "operation_rate_limit_exceeded", "message": "<value>", "request_id": "<id>", "status": 986857}
+          application/json: {"code": "funding_payment_action_required", "message": "<value>", "request_id": "<id>", "status": 298963}
         "500":
-          application/json: {"code": "operation_rate_limit_exceeded", "message": "<value>", "request_id": "<id>", "status": 986857}
+          application/json: {"code": "funding_payment_action_required", "message": "<value>", "request_id": "<id>", "status": 298963}
+    generate:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"allow_styles": false, "auto_crop": true, "model": "arrow-2.5", "prompt": "Rounded monochrome line icons for a work dashboard", "stream": false, "subjects": [{"text": "Inbox"}, {"text": "Calendar"}]}
+      responses:
+        "200":
+          application/json: {"created": 49620, "data": [{"artwork_id": "<id>", "subject": "<value>", "svg": "<value>"}], "id": "<id>", "sRef": "<value>", "style_created": true}
+        "400":
+          application/json: {"code": "funding_payment_action_required", "message": "<value>", "request_id": "<id>", "status": 298963}
+        "500":
+          application/json: {"code": "funding_payment_action_required", "message": "<value>", "request_id": "<id>", "status": 298963}
+    inlineStyle:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"allow_styles": false, "auto_crop": true, "model": "arrow-2.5", "stream": false, "style": {"attributes": {"line_cap": "round", "outline_solid": "outline", "stroke_width": 2, "viewbox_size": 24}, "prompt": "Simple dashboard icons with rounded corners and generous spacing"}, "subjects": [{"text": "Inbox"}, {"text": "Calendar"}]}
+      responses:
+        "200":
+          application/json: {"created": 49620, "data": [{"artwork_id": "<id>", "subject": "<value>", "svg": "<value>"}], "id": "<id>", "sRef": "<value>", "style_created": true}
+        "400":
+          application/json: {"code": "funding_payment_action_required", "message": "<value>", "request_id": "<id>", "status": 298963}
+        "500":
+          application/json: {"code": "funding_payment_action_required", "message": "<value>", "request_id": "<id>", "status": 298963}
+    stream:
+      parameters:
+        header:
+          x-trace-id: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N"
+      requestBody:
+        application/json: {"allow_styles": false, "auto_crop": true, "model": "arrow-2.5", "stream": true, "subjects": [{"text": "Bicycle"}, {"text": "Helmet"}]}
+      responses:
+        "200":
+          application/json: {"created": 49620, "data": [{"artwork_id": "<id>", "subject": "<value>", "svg": "<value>"}], "id": "<id>", "sRef": "<value>", "style_created": true}
+        "400":
+          application/json: {"code": "funding_payment_action_required", "message": "<value>", "request_id": "<id>", "status": 298963}
+        "500":
+          application/json: {"code": "funding_payment_action_required", "message": "<value>", "request_id": "<id>", "status": 298963}
 examplesVersion: 1.0.2
 generatedTests: {}

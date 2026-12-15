@@ -42,3 +42,29 @@ actions:
   - target: $.components.schemas.Stroke.properties.linejoin
     update:
       title: StrokeLinejoin
+  - target: $.components.schemas.IconGenerationRequest.allOf
+    remove: true
+  - target: $.components.schemas
+    update:
+      Type:
+        type: string
+        enum:
+          - error
+  - target: $.components.schemas.PublicErrorSseEventData.properties.type
+    remove: true
+  - target: $.components.schemas.PublicErrorSseEventData.properties
+    update:
+      type:
+        $ref: "#/components/schemas/Type"
+  - target: $.components.schemas.SvgDraftEventData.properties.update_type
+    update:
+      title: UpdateType
+  - target: $.components.schemas.IconStreamEventData.properties.type
+    update:
+      title: IconStreamEventDataType
+  - target: $.components.schemas.IconStreamEventData.properties.update_type
+    update:
+      title: IconStreamEventDataUpdateType
+  - target: $.components.schemas.IconStreamEventData.properties.preview_kind
+    update:
+      title: IconStreamEventDataPreviewKind

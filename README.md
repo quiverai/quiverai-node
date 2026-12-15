@@ -124,23 +124,10 @@ const quiverAI = new QuiverAI({
 async function run() {
   const result = await quiverAI.icons.editIcon({
     iconEditRequest: {
-      attributes: {
-        viewBox: {
-          height: 512,
-          minX: 0,
-          minY: 0,
-          width: 512,
-        },
-      },
       model: "arrow-2.5",
-      reasoningEffort: "medium",
-      references: [
-        {
-          url: "https://example.com/uploads/reference1.png",
-        },
-      ],
+      prompt: "Make the outline rounder",
       svgSource: {
-        base64: "PHN2Zy8+",
+        url: "https://example.com/uploads/icon.svg",
       },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
@@ -240,23 +227,10 @@ const quiverAI = new QuiverAI({
 async function run() {
   const result = await quiverAI.icons.editIcon({
     iconEditRequest: {
-      attributes: {
-        viewBox: {
-          height: 512,
-          minX: 0,
-          minY: 0,
-          width: 512,
-        },
-      },
       model: "arrow-2.5",
-      reasoningEffort: "medium",
-      references: [
-        {
-          url: "https://example.com/uploads/reference1.png",
-        },
-      ],
+      prompt: "Make the outline rounder",
       svgSource: {
-        base64: "PHN2Zy8+",
+        url: "https://example.com/uploads/icon.svg",
       },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
@@ -289,23 +263,10 @@ const quiverAI = new QuiverAI({
 async function run() {
   const result = await quiverAI.icons.editIcon({
     iconEditRequest: {
-      attributes: {
-        viewBox: {
-          height: 512,
-          minX: 0,
-          minY: 0,
-          width: 512,
-        },
-      },
       model: "arrow-2.5",
-      reasoningEffort: "medium",
-      references: [
-        {
-          url: "https://example.com/uploads/reference1.png",
-        },
-      ],
+      prompt: "Make the outline rounder",
       svgSource: {
-        base64: "PHN2Zy8+",
+        url: "https://example.com/uploads/icon.svg",
       },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
@@ -350,23 +311,10 @@ const quiverAI = new QuiverAI({
 async function run() {
   const result = await quiverAI.icons.editIcon({
     iconEditRequest: {
-      attributes: {
-        viewBox: {
-          height: 512,
-          minX: 0,
-          minY: 0,
-          width: 512,
-        },
-      },
       model: "arrow-2.5",
-      reasoningEffort: "medium",
-      references: [
-        {
-          url: "https://example.com/uploads/reference1.png",
-        },
-      ],
+      prompt: "Make the outline rounder",
       svgSource: {
-        base64: "PHN2Zy8+",
+        url: "https://example.com/uploads/icon.svg",
       },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
@@ -406,23 +354,10 @@ async function run() {
   try {
     const result = await quiverAI.icons.editIcon({
       iconEditRequest: {
-        attributes: {
-          viewBox: {
-            height: 512,
-            minX: 0,
-            minY: 0,
-            width: 512,
-          },
-        },
         model: "arrow-2.5",
-        reasoningEffort: "medium",
-        references: [
-          {
-            url: "https://example.com/uploads/reference1.png",
-          },
-        ],
+        prompt: "Make the outline rounder",
         svgSource: {
-          base64: "PHN2Zy8+",
+          url: "https://example.com/uploads/icon.svg",
         },
       },
       xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
@@ -482,23 +417,10 @@ const quiverAI = new QuiverAI({
 async function run() {
   const result = await quiverAI.icons.editIcon({
     iconEditRequest: {
-      attributes: {
-        viewBox: {
-          height: 512,
-          minX: 0,
-          minY: 0,
-          width: 512,
-        },
-      },
       model: "arrow-2.5",
-      reasoningEffort: "medium",
-      references: [
-        {
-          url: "https://example.com/uploads/reference1.png",
-        },
-      ],
+      prompt: "Make the outline rounder",
       svgSource: {
-        base64: "PHN2Zy8+",
+        url: "https://example.com/uploads/icon.svg",
       },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",

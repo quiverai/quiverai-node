@@ -34,7 +34,7 @@ export enum GenerateIconsAcceptEnum {
  * Generate icons
  *
  * @remarks
- * Generates one or more icon SVGs from subject prompts and optional style data.
+ * Generates one or more icon SVGs from subject prompts. Use `style` to describe a shared look for all subjects or `sRef` to reuse a saved style. Only one of `style` and `sRef` can be non-null. Set `allow_styles` to `true` to request a saved style. If your storage policy permits the save, reuse the returned `sRef` in later requests. If your organization has no access to a model that supports Icons, the API returns 404 `invalid_request`. If your organization has access but your key excludes the requested operation or model, the API returns 403.
  */
 export function iconsGenerateIcons(
   client: QuiverAICore,

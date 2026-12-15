@@ -7,10 +7,10 @@ import { SvgStreamEvent1 } from "@quiverai/sdk/sdk/models/shared";
 
 let value: SvgStreamEvent1 = {
   data: {
-    code: "request_timeout",
+    code: "operation_rate_limit_exceeded",
     message: "<value>",
     requestId: "<id>",
-    status: 886719,
+    status: 904062,
     type: "error",
   },
   event: "error",

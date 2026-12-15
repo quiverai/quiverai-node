@@ -7,28 +7,41 @@ import { safeParse } from "../../../lib/schemas.js";
 import { ClosedEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
+import {
+  IconStreamEventData,
+  IconStreamEventData$inboundSchema,
+} from "./iconstreameventdata.js";
+import {
+  PublicErrorSseEventData,
+  PublicErrorSseEventData$inboundSchema,
+} from "./publicerrorsseeventdata.js";
+
+export type IconStreamEvent2 = {
+  data: PublicErrorSseEventData;
+  event: "error";
+};
 
 export const Event = {
   Generating: "generating",
   Draft: "draft",
   Content: "content",
-  Error: "error",
 } as const;
 export type Event = ClosedEnum<typeof Event>;
 
-export type IconStreamEvent = {
-  data: { [k: string]: any };
+export type IconStreamEvent1 = {
+  data: IconStreamEventData;
   event: Event;
 };
 
-/** @internal */
-export const Event$inboundSchema: z.ZodNativeEnum<typeof Event> = z.nativeEnum(
-  Event,
-);
+export type IconStreamEvent =
+  | (IconStreamEvent1 & { event: "generating" })
+  | (IconStreamEvent1 & { event: "draft" })
+  | (IconStreamEvent1 & { event: "content" })
+  | IconStreamEvent2;
 
 /** @internal */
-export const IconStreamEvent$inboundSchema: z.ZodType<
-  IconStreamEvent,
+export const IconStreamEvent2$inboundSchema: z.ZodType<
+  IconStreamEvent2,
   z.ZodTypeDef,
   unknown
 > = z.object({
@@ -40,9 +53,70 @@ export const IconStreamEvent$inboundSchema: z.ZodType<
       ctx.addIssue({ code: "custom", message: `malformed json: ${err}` });
       return z.NEVER;
     }
-  }).pipe(z.record(z.any())),
+  }).pipe(PublicErrorSseEventData$inboundSchema),
+  event: z.literal("error"),
+});
+
+export function iconStreamEvent2FromJSON(
+  jsonString: string,
+): SafeParseResult<IconStreamEvent2, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => IconStreamEvent2$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'IconStreamEvent2' from JSON`,
+  );
+}
+
+/** @internal */
+export const Event$inboundSchema: z.ZodNativeEnum<typeof Event> = z.nativeEnum(
+  Event,
+);
+
+/** @internal */
+export const IconStreamEvent1$inboundSchema: z.ZodType<
+  IconStreamEvent1,
+  z.ZodTypeDef,
+  unknown
+> = z.object({
+  data: z.unknown().transform((v, ctx) => {
+    if (typeof v !== "string") return v;
+    try {
+      return JSON.parse(v);
+    } catch (err) {
+      ctx.addIssue({ code: "custom", message: `malformed json: ${err}` });
+      return z.NEVER;
+    }
+  }).pipe(IconStreamEventData$inboundSchema),
   event: Event$inboundSchema,
 });
+
+export function iconStreamEvent1FromJSON(
+  jsonString: string,
+): SafeParseResult<IconStreamEvent1, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => IconStreamEvent1$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'IconStreamEvent1' from JSON`,
+  );
+}
+
+/** @internal */
+export const IconStreamEvent$inboundSchema: z.ZodType<
+  IconStreamEvent,
+  z.ZodTypeDef,
+  unknown
+> = z.union([
+  z.lazy(() => IconStreamEvent1$inboundSchema).and(
+    z.object({ event: z.literal("generating") }),
+  ),
+  z.lazy(() => IconStreamEvent1$inboundSchema).and(
+    z.object({ event: z.literal("draft") }),
+  ),
+  z.lazy(() => IconStreamEvent1$inboundSchema).and(
+    z.object({ event: z.literal("content") }),
+  ),
+  z.lazy(() => IconStreamEvent2$inboundSchema),
+]);
 
 export function iconStreamEventFromJSON(
   jsonString: string,

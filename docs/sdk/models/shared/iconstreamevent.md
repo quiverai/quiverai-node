@@ -1,19 +1,53 @@
 # IconStreamEvent
 
-## Example Usage
+
+## Supported Types
+
+### `shared.IconStreamEvent1`
 
 ```typescript
-import { IconStreamEvent } from "@quiverai/sdk/sdk/models/shared";
+const value: shared.IconStreamEvent1 = {
+  data: {
+    type: "content",
+  },
+  event: "content",
+};
+```
 
-let value: IconStreamEvent = {
-  data: {},
+### `shared.IconStreamEvent1`
+
+```typescript
+const value: shared.IconStreamEvent1 = {
+  data: {
+    type: "content",
+  },
+  event: "content",
+};
+```
+
+### `shared.IconStreamEvent1`
+
+```typescript
+const value: shared.IconStreamEvent1 = {
+  data: {
+    type: "content",
+  },
+  event: "content",
+};
+```
+
+### `shared.IconStreamEvent2`
+
+```typescript
+const value: shared.IconStreamEvent2 = {
+  data: {
+    code: "operation_rate_limit_exceeded",
+    message: "<value>",
+    requestId: "<id>",
+    status: 904062,
+    type: "error",
+  },
   event: "error",
 };
 ```
 
-## Fields
-
-| Field                                               | Type                                                | Required                                            | Description                                         |
-| --------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------- |
-| `data`                                              | Record<string, *any*>                               | :heavy_check_mark:                                  | N/A                                                 |
-| `event`                                             | [shared.Event](../../../sdk/models/shared/event.md) | :heavy_check_mark:                                  | N/A                                                 |

@@ -34,7 +34,7 @@ export enum EditIconAcceptEnum {
  * Edit icon
  *
  * @remarks
- * Edits one icon SVG from an existing SVG source. Set at least one of `prompt`, `stroke`, or `attributes.viewBox`. Use `prompt` for an instruction such as changing the background, or `stroke` to set exact stroke values. Send `prompt` and `stroke` in separate requests. Set `attributes.viewBox` to resize the icon on its own or with either edit.
+ * Edits one icon SVG from an existing SVG source. Set at least one of `prompt`, `stroke`, or `attributes.viewBox`. Use `prompt` for an instruction such as changing the background, or `stroke` to set exact stroke values. Send `prompt` and `stroke` in separate requests. Set `attributes.viewBox` to resize the icon on its own or with either edit. Pass a saved `sRef` to reuse its style. If your organization has no access to a model that supports Icons, the API returns 404 `invalid_request`. If your organization has access but your key excludes the requested operation or model, the API returns 403.
  */
 export function iconsEditIcon(
   client: QuiverAICore,

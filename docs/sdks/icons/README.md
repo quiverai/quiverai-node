@@ -11,7 +11,7 @@ Generate and edit first-class icon SVGs.
 
 ## editIcon
 
-Edits one icon SVG from an existing SVG source. Set at least one of `prompt`, `stroke`, or `attributes.viewBox`. Use `prompt` for an instruction such as changing the background, or `stroke` to set exact stroke values. Send `prompt` and `stroke` in separate requests. Set `attributes.viewBox` to resize the icon on its own or with either edit.
+Edits one icon SVG from an existing SVG source. Set at least one of `prompt`, `stroke`, or `attributes.viewBox`. Use `prompt` for an instruction such as changing the background, or `stroke` to set exact stroke values. Send `prompt` and `stroke` in separate requests. Set `attributes.viewBox` to resize the icon on its own or with either edit. Pass a saved `sRef` to reuse its style. If your organization has no access to a model that supports Icons, the API returns 404 `invalid_request`. If your organization has access but your key excludes the requested operation or model, the API returns 403.
 
 ### Example Usage: animationSvgSourceInvalid
 
@@ -266,6 +266,69 @@ async function run() {
       ],
       svgSource: {
         base64: "PHN2Zy8+",
+      },
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  });
+  if (res.ok) {
+    const { value: result } = res;
+    console.log(result);
+  } else {
+    console.log("iconsEditIcon failed:", res.error);
+  }
+}
+
+run();
+```
+### Example Usage: edit
+
+<!-- UsageSnippet language="typescript" operationID="editIcon" method="post" path="/v1/icons/edits" example="edit" -->
+```typescript
+import { QuiverAI } from "@quiverai/sdk";
+
+const quiverAI = new QuiverAI({
+  bearerAuth: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const result = await quiverAI.icons.editIcon({
+    iconEditRequest: {
+      model: "arrow-2.5",
+      prompt: "Make the outline rounder",
+      svgSource: {
+        url: "https://example.com/uploads/icon.svg",
+      },
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  });
+
+  console.log(result);
+}
+
+run();
+```
+
+### Standalone function
+
+The standalone function version of this method:
+
+```typescript
+import { QuiverAICore } from "@quiverai/sdk/core.js";
+import { iconsEditIcon } from "@quiverai/sdk/funcs/iconsEditIcon.js";
+
+// Use `QuiverAICore` for best tree-shaking performance.
+// You can create one instance of it to use across an application.
+const quiverAI = new QuiverAICore({
+  bearerAuth: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const res = await iconsEditIcon(quiverAI, {
+    iconEditRequest: {
+      model: "arrow-2.5",
+      prompt: "Make the outline rounder",
+      svgSource: {
+        url: "https://example.com/uploads/icon.svg",
       },
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
@@ -1459,7 +1522,7 @@ run();
 
 ## generateIcons
 
-Generates one or more icon SVGs from subject prompts and optional style data.
+Generates one or more icon SVGs from subject prompts. Use `style` to describe a shared look for all subjects or `sRef` to reuse a saved style. Only one of `style` and `sRef` can be non-null. Set `allow_styles` to `true` to request a saved style. If your storage policy permits the save, reuse the returned `sRef` in later requests. If your organization has no access to a model that supports Icons, the API returns 404 `invalid_request`. If your organization has access but your key excludes the requested operation or model, the API returns 403.
 
 ### Example Usage: animationSvgSourceInvalid
 
@@ -1662,6 +1725,79 @@ async function run() {
 
 run();
 ```
+### Example Usage: generate
+
+<!-- UsageSnippet language="typescript" operationID="generateIcons" method="post" path="/v1/icons/generations" example="generate" -->
+```typescript
+import { QuiverAI } from "@quiverai/sdk";
+
+const quiverAI = new QuiverAI({
+  bearerAuth: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const result = await quiverAI.icons.generateIcons({
+    iconGenerationRequest: {
+      model: "arrow-2.5",
+      prompt: "Rounded monochrome line icons for a work dashboard",
+      subjects: [
+        {
+          text: "Inbox",
+        },
+        {
+          text: "Calendar",
+        },
+      ],
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  });
+
+  console.log(result);
+}
+
+run();
+```
+
+### Standalone function
+
+The standalone function version of this method:
+
+```typescript
+import { QuiverAICore } from "@quiverai/sdk/core.js";
+import { iconsGenerateIcons } from "@quiverai/sdk/funcs/iconsGenerateIcons.js";
+
+// Use `QuiverAICore` for best tree-shaking performance.
+// You can create one instance of it to use across an application.
+const quiverAI = new QuiverAICore({
+  bearerAuth: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const res = await iconsGenerateIcons(quiverAI, {
+    iconGenerationRequest: {
+      model: "arrow-2.5",
+      prompt: "Rounded monochrome line icons for a work dashboard",
+      subjects: [
+        {
+          text: "Inbox",
+        },
+        {
+          text: "Calendar",
+        },
+      ],
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  });
+  if (res.ok) {
+    const { value: result } = res;
+    console.log(result);
+  } else {
+    console.log("iconsGenerateIcons failed:", res.error);
+  }
+}
+
+run();
+```
 ### Example Usage: inferenceRegionUnsupported
 
 <!-- UsageSnippet language="typescript" operationID="generateIcons" method="post" path="/v1/icons/generations" example="inferenceRegionUnsupported" -->
@@ -1716,6 +1852,95 @@ async function run() {
         references: null,
       },
       subjects: [],
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  });
+  if (res.ok) {
+    const { value: result } = res;
+    console.log(result);
+  } else {
+    console.log("iconsGenerateIcons failed:", res.error);
+  }
+}
+
+run();
+```
+### Example Usage: inlineStyle
+
+<!-- UsageSnippet language="typescript" operationID="generateIcons" method="post" path="/v1/icons/generations" example="inlineStyle" -->
+```typescript
+import { QuiverAI } from "@quiverai/sdk";
+
+const quiverAI = new QuiverAI({
+  bearerAuth: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const result = await quiverAI.icons.generateIcons({
+    iconGenerationRequest: {
+      model: "arrow-2.5",
+      style: {
+        attributes: {
+          lineCap: "round",
+          outlineSolid: "outline",
+          strokeWidth: 2,
+          viewboxSize: 24,
+        },
+        prompt: "Simple dashboard icons with rounded corners and generous spacing",
+      },
+      subjects: [
+        {
+          text: "Inbox",
+        },
+        {
+          text: "Calendar",
+        },
+      ],
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  });
+
+  console.log(result);
+}
+
+run();
+```
+
+### Standalone function
+
+The standalone function version of this method:
+
+```typescript
+import { QuiverAICore } from "@quiverai/sdk/core.js";
+import { iconsGenerateIcons } from "@quiverai/sdk/funcs/iconsGenerateIcons.js";
+
+// Use `QuiverAICore` for best tree-shaking performance.
+// You can create one instance of it to use across an application.
+const quiverAI = new QuiverAICore({
+  bearerAuth: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const res = await iconsGenerateIcons(quiverAI, {
+    iconGenerationRequest: {
+      model: "arrow-2.5",
+      style: {
+        attributes: {
+          lineCap: "round",
+          outlineSolid: "outline",
+          strokeWidth: 2,
+          viewboxSize: 24,
+        },
+        prompt: "Simple dashboard icons with rounded corners and generous spacing",
+      },
+      subjects: [
+        {
+          text: "Inbox",
+        },
+        {
+          text: "Calendar",
+        },
+      ],
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
@@ -2453,6 +2678,79 @@ async function run() {
         references: null,
       },
       subjects: [],
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  });
+  if (res.ok) {
+    const { value: result } = res;
+    console.log(result);
+  } else {
+    console.log("iconsGenerateIcons failed:", res.error);
+  }
+}
+
+run();
+```
+### Example Usage: stream
+
+<!-- UsageSnippet language="typescript" operationID="generateIcons" method="post" path="/v1/icons/generations" example="stream" -->
+```typescript
+import { QuiverAI } from "@quiverai/sdk";
+
+const quiverAI = new QuiverAI({
+  bearerAuth: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const result = await quiverAI.icons.generateIcons({
+    iconGenerationRequest: {
+      model: "arrow-2.5",
+      stream: true,
+      subjects: [
+        {
+          text: "Bicycle",
+        },
+        {
+          text: "Helmet",
+        },
+      ],
+    },
+    xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
+  });
+
+  console.log(result);
+}
+
+run();
+```
+
+### Standalone function
+
+The standalone function version of this method:
+
+```typescript
+import { QuiverAICore } from "@quiverai/sdk/core.js";
+import { iconsGenerateIcons } from "@quiverai/sdk/funcs/iconsGenerateIcons.js";
+
+// Use `QuiverAICore` for best tree-shaking performance.
+// You can create one instance of it to use across an application.
+const quiverAI = new QuiverAICore({
+  bearerAuth: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const res = await iconsGenerateIcons(quiverAI, {
+    iconGenerationRequest: {
+      model: "arrow-2.5",
+      stream: true,
+      subjects: [
+        {
+          text: "Bicycle",
+        },
+        {
+          text: "Helmet",
+        },
+      ],
     },
     xTraceId: "trace_01J9AZ3XJ7D5S9ZV2Q5Z8E1A4N",
   });
