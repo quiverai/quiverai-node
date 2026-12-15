@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.805.0
   generationVersion: 2.954.8
-  releaseVersion: 0.9.7
-  configChecksum: f47152809a38a5d4ccd68389699a05d1
+  releaseVersion: 0.9.8
+  configChecksum: 61f676320f0faa264360de6b41f0d9f6
   repoURL: https://github.com/quiverai/quiverai-node.git
   installationURL: https://github.com/quiverai/quiverai-node
   published: true
 persistentEdits:
-  generation_id: 0686a547-af63-4669-ad31-717e9cf7ca51
-  pristine_commit_hash: aa1e95389ee49b019a7c75fcd1b401adcec7fdfa
-  pristine_tree_hash: c5c944f35700aab445a413734b11f1c63470f238
+  generation_id: 985f50aa-019a-412c-a4ab-73d6d29cba9e
+  pristine_commit_hash: a83e047306910180112be6ff7d910b08d3f86fc6
+  pristine_tree_hash: 5d4cfb4af74a344b3bdee064f0797327f6572e0f
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -629,12 +629,12 @@ trackedFiles:
     pristine_git_object: cc173cc598005ddf714e2215e0304c0ab85583a9
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:19d42ad4e5db9319d3070445ea96e5578801e572
-    pristine_git_object: d4a22e4b0dc48722891c4a3a1f1958f09777daf0
+    last_write_checksum: sha1:9019583eadab231ce8def999ef09979eaa5232b3
+    pristine_git_object: 249ba475849b5e3880488c20121961b2cc75977e
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:943cdbc8d537ccd52f1632537f187b3cda0c836a
-    pristine_git_object: 49d988e8c04752e628c2dff1db7a6dd2fd2f7ce3
+    last_write_checksum: sha1:634c084ac56710837f9b470ec19149a3545f6226
+    pristine_git_object: 840d91e4eb02a20b7ef5fee7df0678bbdd2c7077
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:f68eeda1706ded6626e158d7a1e7bda00e0e71e2
@@ -697,8 +697,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:11d0e0d4d29cd8b7d1edcf0799c7a7aff9b911fc
-    pristine_git_object: e13ae0611cf9bce5c3e9f02d7880b3c4ce5ef8dd
+    last_write_checksum: sha1:c2d9814efdb33a40ea4804fdbbcacd24d8869198
+    pristine_git_object: 490bfe915af53d626b6f9e96bdfef87d3faf2741
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:a257d6f6108693db2197617c579400bc8f0da914
